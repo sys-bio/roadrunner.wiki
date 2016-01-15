@@ -16,6 +16,8 @@ Contributors are responsible for ensuring that their contributions do not break 
 
 If you think a change might break the build, you can push the change to a feature branch and open a pull request from the feature branch into **develop**. Travis will automatically build and test the pull request, preventing potentially hazardous changes from being committed to **develop**.
 
+
+
 #Contribution Guidelines and Style Guide
 
 The most important part of coding is that it must be readable and understandable. Someone new to the code should, with reasonable effort be able understand what is going on. Remember that source code is for humans to read, not just computers. See maintenance for tips.
