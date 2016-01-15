@@ -16,7 +16,7 @@ Contributors are responsible for ensuring that their contributions do not break 
 
 If you think a change might break the build, you can push the change to a feature branch and open a pull request from the feature branch into **develop**. Travis will automatically build and test the pull request, preventing potentially hazardous changes from being committed to **develop**.
 
-
+![Travis Pull Request Example](https://raw.githubusercontent.com/wiki/sys-bio/roadrunner/img/travis-pull-request-example.png)
 
 #Contribution Guidelines and Style Guide
 
