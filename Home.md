@@ -1,6 +1,6 @@
 # Contributing
 
-We welcome contributions to libRoadRunner. libRoadRunner is licensed under version 2.0 of the Apache license. Any contributions you submit to the project must be licensed under the Apache 2.0 license.
+We welcome contributions to libRoadRunner. libRoadRunner is licensed under [version 2.0 of the Apache license](http://www.apache.org/licenses/LICENSE-2.0). Any contributions you submit to the project must be licensed under the [Apache 2.0 license](http://www.apache.org/licenses/LICENSE-2.0).
 
 ## Branch Structure
 
