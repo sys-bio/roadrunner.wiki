@@ -2,6 +2,10 @@
 
 We welcome contributions to libRoadRunner. libRoadRunner is licensed under [version 2.0 of the Apache license](http://www.apache.org/licenses/LICENSE-2.0). Any contributions you submit to the project must be licensed under the [Apache 2.0 license](http://www.apache.org/licenses/LICENSE-2.0).
 
+## Contribution Guidelines
+
+This page contains the contribution guidelines for libRoadRunner. Contibutors are responsible for complying with the guidelines, including (but not limited to) making commits to the correct branch. Maintainers are not responsible for changes made to the wrong branch. Contributors take full responsibility for ensuring that their changes get merged into the develop branch. Contributors must work with maintainers to ensure their changes get merged in **before** deadlines.
+
 ## Branch Structure
 
 The **develop** branch of libRoadRunner is used as the main development branch. The **master** branch is reserved for releases, in order to make the master branch more stable. When a new release is drafted, the changes from **develop** are merged into **master**.
