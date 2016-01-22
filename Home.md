@@ -34,6 +34,15 @@ libRoadRunner uses CTest to automatically run unit tests for each release and vi
 * The Python unit test suite
 * The C++ unit test suite (includes the SBML test suite)
 
+## Releases
+
+The release protocol for libRoadRunner consists of
+* Ensuring all integration tests pass on all platforms (Windows, OS X, Linux)
+* Incrementing the version number in the root CMakeLists.txt in **develop**
+* Updating the changelog in the Debian packager
+* Merging the **develop** branch into **master** via a pull request
+* Creating a GitHub release tag (be sure to select **master** as the target branch)
+
 ##Build System
 
 We currently use CMake as our build system and until something better turns up we will continue to use it. Make sure your code runs on Windows (Visual Studio) and the Mac.
