@@ -45,11 +45,11 @@ The release protocol for libRoadRunner consists of
 
 ##Build System
 
-We currently use CMake as our build system and until something better turns up we will continue to use it. Make sure your code runs on Windows (Visual Studio) and the Mac.
+libRoadRunner uses CMake as a cross-platform build system. We use the Visual Studio 2013 generator on Windows, the XCode generator on Mac OS X, and the Unix Makefiles generator on Linux.
 
 ##Binaries
 
-libRoadRunner is designed to support Mac and Windows, and binaries should always be provided for these platforms for each release.
+libRoadRunner is designed to support Mac OS X and Windows, and binaries should always be provided for these platforms for each release.
 
 ##Maintenance
 
