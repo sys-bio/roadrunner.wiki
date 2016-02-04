@@ -53,13 +53,13 @@ libRoadRunner is designed to support Mac OS X and Windows, and binaries should a
 
 ##Maintenance
 
-Reduce maintenance costs whenever possible
+Reduce maintenance costs whenever possible.
 
 It is important to write code so that it is easy to maintain:
 
-Avoid writing clever code that only you could possibly understand
-Avoid writing code that is at the bleeding edge of a technology
-Only use dependences that are absolutely critical to the project
+Avoid writing clever code that only you could possibly understand.
+Avoid writing code that is at the bleeding edge of a technology.
+Only use dependencies that are absolutely critical to the project.
 
 In addition:
 
@@ -71,5 +71,5 @@ Use sensible names for variables
 
 ##Documentation
 
-Documentation should always be provided for any changes to the libRoadRunner C++ sources via Doxygen tags. For changes to language bindings, the language's respective documentation system should be used. For example, changes to libRoadRunner's Python API should include changes to the Sphinx documentation.
+Documentation should always be provided for any changes to the libRoadRunner C++ sources via Doxygen tags. For changes to language bindings, the language's respective documentation system should be used. For example, changes to libRoadRunner's Python API should include changes to the Sphinx documentation in wrappers/Python/docs.
 
