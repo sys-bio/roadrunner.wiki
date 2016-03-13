@@ -1,5 +1,7 @@
 # Plotting Examples
 
+## Setting Line Style
+
 ```
 import roadrunner
 from roadrunner import RoadRunner
