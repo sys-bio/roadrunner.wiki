@@ -8,7 +8,6 @@
 import roadrunner
 from roadrunner import RoadRunner
 import matplotlib
-import matplotlib.pyplot as plt
 from matplotlib.artist import setp
 
 r = RoadRunner('model.xml')
@@ -25,7 +24,8 @@ setp(plots[2], linestyle='-.')
 setp(plots[3], linestyle=':')
 setp(plots[4], linestyle='steps')
 
-plt.show()
+r.plotLegend()
+r.showPlot()
 ```
 
 **model.xml**
