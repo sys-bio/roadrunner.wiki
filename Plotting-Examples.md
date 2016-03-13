@@ -2,6 +2,8 @@
 
 ## Setting Line Style
 
+![Plotting with line styles](https://raw.githubusercontent.com/wiki/sys-bio/roadrunner/img/plotting-line-styles.png)
+
 ```
 import roadrunner
 from roadrunner import RoadRunner
