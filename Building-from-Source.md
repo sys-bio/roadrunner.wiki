@@ -12,7 +12,7 @@
   * CMake (you can use any front-end but you must be familiar with how to use your front-end)
   * You should have enough experience with your target toolchain to know how to use it. For example, if you are building using Visual Studio, you should know how to use Visual Studio. Roadrunner supports three different build tools (Visual Studio, Xcode, and Makefiles).
 
-# Building Dependencies
+# Building the dependencies
 * Roadrunner has two sets of dependencies: LLVM and non-LLVM
 * LLVM
   * For instructions on downloading and compiling LLVM, refer to the [LLVM release page](http://llvm.org/releases/download.html#3.5.2). Make sure you download and compile LLVM 3.5.2. **Note that ONLY VERSION 3.5.2 is supported.**
