@@ -9,7 +9,8 @@
 # Preliminaries
 * You must be familiar with the following tools. This guide does not teach you how to use them. Refer to their respective manuals for more info.
   * Git
-  * CMake
+  * CMake (you can use any front-end but you must be familiar with how to use your front-end)
+  * You should have enough experience with your target toolchain to know how to use it. For example, if you are building using Visual Studio, you should know how to use Visual Studio. Roadrunner supports three different build tools (Visual Studio, Xcode, and Makefiles) and we cannot provide step-by-step instructions on how to use each of them.
 
 # Dependencies
 * Roadrunner has two sets of dependencies: LLVM and non-LLVM
@@ -21,8 +22,9 @@
   * Create a directory for storing Roadrunner files. This directory will be referred to as `<root>` hereafter.
   * Create a directory `<root>/source` and run `git clone git@github.com:sys-bio/libroadrunner-deps.git` within this directory
   * Create a directory `<root>/build/libroadrunner-deps` and change to this directory
-  * Run CMake with your desired generator and options. Select `<root>/source/libroadrunner-deps` as your source directory. Valid generates are Visual Studio 2014 64- or 32-bit, Xcode, and Unix Makefiles. The required options are as follows:
+  * Run CMake with your desired generator and options. Select `<root>/source/libroadrunner-deps` as your source directory. Valid generates are Visual Studio 2014 64- or 32-bit, Xcode, and Unix Makefiles. Refer to the CMake manual on how to set options. The required options are as follows:
 ```
 CMAKE_BUILD_TYPE=Release
 CMAKE_INSTALL_PREFIX=<root>/install/roadrunner
 ```
+  * Install the project. For Visual Studio, run the INSTALL target. For Xcode, select the install target and hit run. For a Makefile build, run make.
