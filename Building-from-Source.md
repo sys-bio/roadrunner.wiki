@@ -6,6 +6,11 @@
   * You are running on an older/unsupported platform (but note in this case that the following instructions may not apply to you - you will need to possess the skills to get Roadrunner compiled on your own if you wish to run on an unsupported platform)
 * In any case, note that compiling Roadrunner from source can take quite a while (expect to devote at least 1 day)
 
+# Preliminaries
+* You must be familiar with the following tools. This guide does not teach you how to use them. Refer to their respective manuals for more info.
+  * Git
+  * CMake
+
 # Dependencies
 * Roadrunner has two sets of dependencies: LLVM and non-LLVM
 * LLVM
@@ -13,3 +18,11 @@
   * (We recommend using CMake to do an out-of-source build of LLVM. Install it to a non-system-wide directory. The Roadrunner team never uses Autotools to compile LLVM.)
 * Non-LLVM
   * All dependencies other than LLVM are hosted in their own repository: https://github.com/sys-bio/libroadrunner-deps
+  * Create a directory for storing Roadrunner files. This directory will be referred to as `<root>` hereafter.
+  * Create a directory `<root>/source` and run `git clone git@github.com:sys-bio/libroadrunner-deps.git` within this directory
+  * Create a directory `<root>/build/libroadrunner-deps` and change to this directory
+  * Run CMake with your desired generator and options. Select `<root>/source/libroadrunner-deps` as your source directory. Valid generates are Visual Studio 2014 64- or 32-bit, Xcode, and Unix Makefiles. The required options are as follows:
+```
+CMAKE_BUILD_TYPE=Release
+CMAKE_INSTALL_PREFIX=<root>/install/roadrunner
+```
