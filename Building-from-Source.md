@@ -10,9 +10,9 @@
 * You must be familiar with the following tools. This guide does not teach you how to use them. Refer to their respective manuals for more info.
   * Git
   * CMake (you can use any front-end but you must be familiar with how to use your front-end)
-  * You should have enough experience with your target toolchain to know how to use it. For example, if you are building using Visual Studio, you should know how to use Visual Studio. Roadrunner supports three different build tools (Visual Studio, Xcode, and Makefiles) and we cannot provide step-by-step instructions on how to use each of them.
+  * You should have enough experience with your target toolchain to know how to use it. For example, if you are building using Visual Studio, you should know how to use Visual Studio. Roadrunner supports three different build tools (Visual Studio, Xcode, and Makefiles).
 
-# Dependencies
+# Building Dependencies
 * Roadrunner has two sets of dependencies: LLVM and non-LLVM
 * LLVM
   * For instructions on downloading and compiling LLVM, refer to the [LLVM release page](http://llvm.org/releases/download.html#3.5.2). Make sure you download and compile LLVM 3.5.2. **Note that ONLY VERSION 3.5.2 is supported.**
@@ -28,3 +28,19 @@ CMAKE_BUILD_TYPE=Release
 CMAKE_INSTALL_PREFIX=<root>/install/roadrunner
 ```
   * Install the project. For Visual Studio, run the INSTALL target. For Xcode, select the install target and hit run. For a Makefile build, run make.
+
+# Building Roadrunner
+* Navigate to `<root>/source` and run `git clone git@github.com:sys-bio/roadrunner.git`
+* Create a directory `<root>/build/roadrunner` and run CMake with your desired generator and options. The generator should be the same as the one used for the dependencies. Select `<root>/source/roadrunner` as your source directory. Set the following options:
+```
+CMAKE_BUILD_TYPE=Release
+CMAKE_INSTALL_PREFIX=<root>/install/roadrunner
+LLVM_CONFIG_EXECUTABLE=/path/to/llvm-3.5.2/bin/llvm-config
+THIRD_PARTY_INSTALL_FOLDER=<root>/install/roadrunner
+RR_USE_CXX11=OFF
+USE_TR1_CXX_NS=ON for Linux, OFF otherwise
+```
+* For the Python build on OS X, add the following options:
+```
+BUILD_PYTHON=ON
+```
