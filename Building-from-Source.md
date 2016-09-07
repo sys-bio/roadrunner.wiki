@@ -30,7 +30,7 @@ CMAKE_INSTALL_PREFIX=<root>/install/roadrunner
 
 # Building Roadrunner
 * Navigate to `<root>/source` and run `git clone git@github.com:sys-bio/roadrunner.git`
-* Create a directory `<root>/build/roadrunner` and run CMake with your desired generator and options. The generator should be the same as the one used for the dependencies. Select `<root>/source/roadrunner` as your source directory. Set the following options:
+* Create a directory `<root>/build/roadrunner` and run CMake with your desired generator (Makefiles, XCode, or Visual Studio). The generator should be the same as the one used for the dependencies. Select `<root>/source/roadrunner` as your source directory. Set the following options:
 ```
 CMAKE_BUILD_TYPE=Release
 CMAKE_INSTALL_PREFIX=<root>/install/roadrunner
