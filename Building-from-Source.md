@@ -6,10 +6,10 @@
   * You are running on an older/unsupported platform (but note that we do not guarantee that these instructions will work in such a case)
 
 # Preliminaries
-* You must be familiar with the following tools. This guide does not teach you how to use them. Refer to their respective manuals for more info.
+* You must be familiar with the following tools:
   * Git
   * CMake (you can use any front-end but you must be familiar with how to use your front-end)
-  * You should have enough experience with your target toolchain to know how to use it. For example, if you are building using Visual Studio, you should know how to use Visual Studio. Roadrunner supports three different build tools (Visual Studio, Xcode, and Makefiles).
+  * You should have experience with your target toolchain. For example, if you are building using Visual Studio, and the instructions say to build the "INSTALL" target, you should know what this means. Roadrunner supports three different toolchains (Visual Studio, Xcode, and Makefiles).
 
 # Building the dependencies
 * Roadrunner has two sets of dependencies: LLVM and non-LLVM
