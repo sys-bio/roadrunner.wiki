@@ -1,3 +1,6 @@
+# What this guide is not
+* This guide is not intended to teach you the basics of using CMake and its downstream build systems. There are plenty of tutorials on the web that teach this information. This guide is merely a set of instructions for building libroadrunner from source, and it assumes you are familiar with how to compile source code on your target platform.
+
 # Before you begin
 * Pre-compiled binaries are already available for [Anaconda](https://www.continuum.io/downloads) and roadrunner is included out-of-the-box with [Tellurium](http://tellurium.analogmachine.org/).
 * Using these binaries is much easier than compiling Roadrunner yourself. On the other hand, you may want to build from source if you meet any of the following criteria:
