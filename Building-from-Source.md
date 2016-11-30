@@ -29,7 +29,7 @@
 CMAKE_BUILD_TYPE=Release
 CMAKE_INSTALL_PREFIX=<root>/install/roadrunner
 ```
-  * Install the project. For Visual Studio, run the INSTALL target. For Xcode, select the install target and hit run. For a Makefile build, run `make install`.
+  * Build and install the project. For Visual Studio, run the INSTALL target. For Xcode, select the install target and hit run. For a Makefile build, run `make install`.
 
 # Building Roadrunner
 * Navigate to `<root>/source` and run `git clone git@github.com:sys-bio/roadrunner.git`
@@ -49,3 +49,4 @@ PYTHON_EXECUTABLE=/path/to/python-interp
 PYTHON_LIBRARY=/path/to/python-lib
 PYTHON_INCLUDE_DIR=/path/to/python/include/dir
 ```
+* Build and install the project. For Visual Studio, run the INSTALL target. For Xcode, select the install target and hit run. For a Makefile build, run `make install`.
