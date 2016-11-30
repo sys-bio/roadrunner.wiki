@@ -39,7 +39,10 @@ THIRD_PARTY_INSTALL_FOLDER=<root>/install/roadrunner
 RR_USE_CXX11=OFF
 USE_TR1_CXX_NS=ON for Linux, OFF otherwise
 ```
-* For the Python build on OS X, add the following options:
+* To build the Python wrapper, add the following options. These paths will, in general, be different across systems. Therefore, please make note of how your specific Python installation is configured and substitute the appropriate paths for the interpreter, library, and include directory below. If you are using Python3, this information may be easily obtained from the [sysconfig](https://docs.python.org/3/library/sysconfig.html) module.
 ```
 BUILD_PYTHON=ON
+PYTHON_EXECUTABLE=/path/to/python-interp
+PYTHON_LIBRARY=/path/to/python-lib
+PYTHON_INCLUDE_DIR=/path/to/python/include/dir
 ```
