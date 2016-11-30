@@ -41,6 +41,8 @@ LLVM_CONFIG_EXECUTABLE=/path/to/llvm-3.5.2/bin/llvm-config
 THIRD_PARTY_INSTALL_FOLDER=<root>/install/roadrunner
 RR_USE_CXX11=OFF
 USE_TR1_CXX_NS=ON for Linux, OFF otherwise
+LIBSBML_LIBRARY=<absolute-path-to-libsbml>               # May need to be set manually
+LIBSBML_STATIC_LIBRARY=<absolute-path-to-static-libsbml> # May need to be set manually
 ```
 * To build the Python wrapper, add the following options. These paths will, in general, be different across systems. Therefore, please make note of how your specific Python installation is configured and substitute the appropriate paths for the interpreter, library, and include directory below. If you are using Python3, this information may be easily obtained from the [sysconfig](https://docs.python.org/3/library/sysconfig.html) module.
 ```
