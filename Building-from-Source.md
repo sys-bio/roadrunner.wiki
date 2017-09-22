@@ -16,7 +16,7 @@ pip install libroadrunner
   * Since these instructions are platform-generic, you should have experience with your target toolchain. For example, if you are building using Visual Studio, you should know how to build the "INSTALL" target. Roadrunner supports three different toolchains (Visual Studio, Xcode, and Makefiles).
 
 # Building libroadrunner's dependencies
-* Roadrunner has two sets of dependencies: LLVM and non-LLVM
+* Roadrunner has two sets of dependencies: LLVM and non-LLVM. LLVM can be built via a single CMake script. We also provide a single CMake script for building the rest of the dependencies.
 * LLVM
   * For instructions on downloading and compiling LLVM, refer to the [LLVM release page](http://llvm.org/releases/download.html#3.5.2). Make sure you download and compile LLVM 3.5.2. **Note that ONLY VERSION 3.5.2 is supported.**
   * (We recommend using CMake to do an out-of-source build of LLVM. Install it to a non-system-wide directory. The Roadrunner team never uses Autotools to compile LLVM.)
