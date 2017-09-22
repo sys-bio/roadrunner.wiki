@@ -10,10 +10,10 @@ pip install libroadrunner
 ```
 
 # Preliminaries
-* You must be familiar with the following tools:
+* This guide assumes familiarity with the following tools:
   * Git
-  * CMake (you can use any front-end, e.g. GUI or console, but you must be familiar with how to use your front-end)
-  * You should have experience with your target toolchain. For example, if you are building using Visual Studio, and the instructions say to build the "INSTALL" target, you should know what this means. Roadrunner supports three different toolchains (Visual Studio, Xcode, and Makefiles).
+  * CMake (you can use any front-end, e.g. GUI or console)
+  * Since these instructions are platform-generic, you should have experience with your target toolchain. For example, if you are building using Visual Studio, you should know how to build the "INSTALL" target. Roadrunner supports three different toolchains (Visual Studio, Xcode, and Makefiles).
 
 # Building libroadrunner's dependencies
 * Roadrunner has two sets of dependencies: LLVM and non-LLVM
