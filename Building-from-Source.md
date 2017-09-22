@@ -14,6 +14,9 @@ pip install libroadrunner
   * CMake (you can use any front-end, e.g. GUI or console)
   * Since these instructions are platform-generic, you should have experience with your target toolchain. For example, if you are building using Visual Studio, you should know how to build the "INSTALL" target. Roadrunner supports three different toolchains (Visual Studio, Xcode, and Makefiles).
 
+# Visual Studio Requirements
+* You must have the message compiler `MC.exe` somewhere on your system. The Poco CMake script will search for it, but apparently does not use it. You can pass the path to any exe if `MC.exe` is not available.
+
 # Building libroadrunner's dependencies
 * Roadrunner has two sets of dependencies: LLVM and non-LLVM. LLVM can be built via a single CMake script. We also provide a single CMake script for building the rest of the dependencies.
 * LLVM
@@ -24,7 +27,7 @@ pip install libroadrunner
   * Create a directory for storing Roadrunner files. This directory will be referred to as `<root>` hereafter.
   * Create a directory `<root>/source` and run `git clone git@github.com:sys-bio/libroadrunner-deps.git` within this directory
   * Create a directory `<root>/build/libroadrunner-deps` and change to this directory
-  * Run CMake with your desired generator and options. Select `<root>/source/libroadrunner-deps` as your source directory. Valid generates are Visual Studio 2014 64- or 32-bit, Xcode, and Unix Makefiles. Refer to the CMake manual on how to set options. The required options are as follows:
+  * Run CMake with your desired generator and options. Select `<root>/source/libroadrunner-deps` as your source directory. Valid generates are Visual Studio 2015 64- or 32-bit, Xcode, and Unix Makefiles. Refer to the CMake manual on how to set options. The required options are as follows:
 ```
 CMAKE_BUILD_TYPE=Release
 CMAKE_INSTALL_PREFIX=<root>/install/roadrunner
