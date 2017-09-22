@@ -1,5 +1,4 @@
-# What this guide is not
-* This guide is not intended to teach you the basics of using CMake and its downstream build systems. There are plenty of tutorials on the web that teach this information. This guide is merely a set of instructions for building libroadrunner from source, and it assumes you are familiar with how to compile source code on your target platform.
+This guide assumes basic familiarity with git and CMake. Please consult other tutorials if you need more information on these tools.
 
 # Other ways to obtain the software
 
