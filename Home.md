@@ -22,11 +22,11 @@ If you think a change might break the build, you can push the change to a featur
 
 ![Travis Pull Request Example](https://raw.githubusercontent.com/wiki/sys-bio/roadrunner/img/travis-pull-request-example.png)
 
-#Contribution Guidelines and Style Guide
+# Contribution Guidelines and Style Guide
 
 The most important part of coding is that it must be readable and understandable. Someone new to the code should, with reasonable effort be able understand what is going on. Remember that source code is for humans to read, not just computers. See maintenance for tips.
 
-##Testing
+## Testing
 
 libRoadRunner uses CTest to automatically run unit tests for each release and via Travis for each commit to **develop**. These tests include:
 
@@ -43,15 +43,15 @@ The release protocol for libRoadRunner consists of
 * Merging the **develop** branch into **master** via a pull request
 * Creating a GitHub release tag (be sure to select **master** as the target branch)
 
-##Build System
+## Build System
 
 libRoadRunner uses CMake as a cross-platform build system. We use the Visual Studio 2013 generator on Windows, the XCode generator on Mac OS X, and the Unix Makefiles generator on Linux.
 
-##Binaries
+## Binaries
 
 libRoadRunner is designed to support Mac OS X and Windows, and binaries should always be provided for these platforms for each release.
 
-##Maintenance
+## Maintenance
 
 Reduce maintenance costs whenever possible.
 
@@ -69,7 +69,7 @@ Comment your code - but don’t comment the obvious, eg
 ```
 Use sensible names for variables
 
-##Documentation
+## Documentation
 
 Documentation should always be provided for any changes to the libRoadRunner C++ sources via Doxygen tags. For changes to language bindings, the language's respective documentation system should be used. For example, changes to libRoadRunner's Python API should include changes to the Sphinx documentation in wrappers/Python/docs.
 
