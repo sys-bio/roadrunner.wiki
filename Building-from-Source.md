@@ -20,6 +20,8 @@ pip install libroadrunner
 # Building libroadrunner's dependencies
 * Roadrunner has two sets of dependencies: LLVM and non-LLVM. LLVM can be built via a single CMake script. We also provide a single CMake script for building the rest of the dependencies.
 * LLVM
+  * First, make sure that you have an up-to date version of LLVM that has generators that correspond to the development environment that you will be using. For example, if you use Visual Studio 2017, you will need CMake at least above 3.0
+  * Make sure that you are using the same generators and compilers for all of the build process
   * For instructions on downloading and compiling LLVM, refer to the [LLVM release page](http://llvm.org/releases/download.html#3.5.2). Download and compile LLVM version 3.5.2. **Note that ONLY VERSION 3.5.2 is supported.**
   * (We recommend using CMake to do an out-of-source build of LLVM. Install it to a non-system-wide directory. The Roadrunner team never uses Autotools to compile LLVM.)
 * Non-LLVM
