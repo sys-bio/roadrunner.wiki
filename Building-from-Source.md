@@ -26,6 +26,7 @@ environment that you will be using. For example, if you use Visual Studio 2017, 
   * Make sure that you are using the same generators and compilers for all of the build process
   * For instructions on downloading and compiling LLVM, refer to the [LLVM release page](http://llvm.org/releases/download.html#3.5.2). Download and compile LLVM version 3.5.2. **Note that ONLY VERSION 3.5.2 is supported.**
   * (We recommend using CMake to do an out-of-source build of LLVM. Install it to a non-system-wide directory. The Roadrunner team never uses Autotools to compile LLVM.)
+  * On Windows, you may have to change the LLVM install prefix to something other than Program Files, 
 * Non-LLVM
   * All dependencies other than LLVM are hosted in their own repository: https://github.com/sys-bio/libroadrunner-deps
   * Create a directory for storing Roadrunner files. This directory will be referred to as `<root>` hereafter.
