@@ -19,8 +19,8 @@ pip install libroadrunner
 
 # Building libroadrunner's dependencies
 * Roadrunner has two sets of dependencies: LLVM and non-LLVM. LLVM can be built via a single CMake script. We also provide a single CMake script for building the rest of the dependencies.
-* LLVM
-  * Even though at the moment, only LLVM 3.5.2 is supported, **LLVM 3.5.2 will not compile on Visual Studio 2017 or greater**. We are planning on upgrading the LLVM version, which will be compatible with later versions of Visual Studio, but for now please use VS 2015
+## LLVM
+  * Right now, only **an edited version of LLVM 3.5.2** is supported. There are just a few small fixes to the LLVM source to get it to compile on Visual Studio greater than 2013. You can either [download it here]() or you can read about the three lines of changes in [this issue (460)](https://github.com/sys-bio/roadrunner/issues/460)
   * First, make sure that you have an up-to date version of CMake that has generators that correspond to the development 
 environment that you will be using. For example, if you use Visual Studio 2017, you will need CMake at least above 3.0
     * Fun note: If you do need to install a newer version of CMake, it won't uninstall the older version, so make sure you're not just using the old version again.
@@ -28,7 +28,7 @@ environment that you will be using. For example, if you use Visual Studio 2017, 
   * For instructions on downloading and compiling LLVM, refer to the [LLVM release page](http://llvm.org/releases/download.html#3.5.2). Download and compile LLVM version 3.5.2. **Note that ONLY VERSION 3.5.2 is supported.**
   * (We recommend using CMake to do an out-of-source build of LLVM. Install it to a non-system-wide directory. The Roadrunner team never uses Autotools to compile LLVM.)
   * On Windows, you may have to change the LLVM install prefix to something other than Program Files, 
-* Non-LLVM
+## Non-LLVM
   * All dependencies other than LLVM are hosted in their own repository: https://github.com/sys-bio/libroadrunner-deps
   * Create a directory for storing Roadrunner files. This directory will be referred to as `<root>` hereafter.
   * Create a directory `<root>/source` and run `git clone git@github.com:sys-bio/libroadrunner-deps.git` within this directory
