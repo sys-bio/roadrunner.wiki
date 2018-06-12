@@ -12,6 +12,7 @@ pip install libroadrunner
 * This guide assumes familiarity with the following tools:
   * Git
   * CMake (you can use any front-end, e.g. GUI or console)
+    * If you are not familiar with CMake, check out [our intro to CMake](https://github.com/sys-bio/roadrunner/wiki/CMake-Intro)
   * Since these instructions are platform-generic, you should have experience with your target toolchain. For example, if you are building using Visual Studio, you should know how to build the "INSTALL" target. Roadrunner supports three different toolchains (Visual Studio, Xcode, and Makefiles).
 
 # Visual Studio Requirements
