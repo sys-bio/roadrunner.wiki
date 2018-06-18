@@ -1,22 +1,24 @@
 # Purpose
 
-We wanted to verify that Tellurium/Roadrunner is faster than competing modeling software. This is a description of our methods to test the speeds of Tellurium and others under different circumstances.
+We wanted to verify that Tellurium/Roadrunner is faster than competing modeling software. This page lists our results and description of our methods to test the speeds of Tellurium and others under different circumstances.
 
-## Tellurium
+# Results
 
-## COPASI
+# Tellurium
 
-## Sim Biology
+# COPASI
+
+# Sim Biology
 
 This is a MATLAB extension, and although it has a GUI that can be used to create and test models, we need to use the console interface to benchmark it. 
 
-### Tools
+## Tools
 
 The timing tools we are using here are MathWorks' own commands `tic` and `toc`. Tic starts the timer, and toc displays the current time.
 
 Another useful MATLAB tool is `linspace(start,end,n)` which generates a vector of `n` items starting from `start` until `end` evenly spaced
 
-### Overview
+## Overview
 
 Sim Biology has a few important concepts, some of which are borrowed from another MathWorks modeling tool: Simulink.
 
@@ -32,4 +34,4 @@ The Configuration Set is just as it sounds, a set of options that determines how
 cs = getConfigSet(modelObj, 'active')
 ```
 
-## SBML Simulator (Java)
+# SBML Simulator (Java)
