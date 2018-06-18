@@ -1,6 +1,6 @@
 # Purpose
 
-We wanted to verify that Tellurium/Roadrunner is faster than competing modeling software. This page lists our results and description of our methods to test the speeds of Tellurium and others under different circumstances.
+We wanted to verify that Tellurium/Roadrunner is faster than competing simulations software. This page lists our results and description of our methods to test the speeds of Tellurium and others under different circumstances.
 
 # Results
 
