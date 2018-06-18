@@ -18,7 +18,15 @@ This is a MATLAB extension, and although it has a GUI that can be used to create
 
 The timing tools we are using here are MathWorks' own commands `tic` and `toc`. Tic starts the timer, and toc displays the current time.
 
-Another useful MATLAB tool is `linspace(start,end,n)` which generates a vector of `n` items starting from `start` until `end` evenly spaced
+Another useful MATLAB tool is `linspace(start,end,n)` which generates a vector of `n` items starting from `start` 
+until `end` evenly spaced
+
+By default when you run a statement on the MATLAB shell, it will printout the value. It turns out that IO is very slow and skews timing results, especially on programs that run for less than a second. To suppress IO in MATLAB, end a statement with a semicolon
+
+```MATLAB
+sbiosimulate(modelObj)  % Prints out everything
+sbiosimulate(modelObj); % Does not print
+```
 
 ## Overview
 
