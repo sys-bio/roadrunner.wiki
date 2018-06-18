@@ -10,6 +10,54 @@ We did most of our testing with a rather large model that would put adequate str
 
 # COPASI
 
+As with any GUI tool, explaining how to navigate it can be difficult. Here
+I’ll explain the significance of some of the important features, how to run a
+simulation, and get the output to benchmark the speed of COPASI
+
+##  Overview
+There are four sections to COPASI: Model, Tasks, Output Specifications,
+and Functions. Since we are really just benchmarking by importing SBML,
+the last section isn’t super important. On to the other three!
+
+## Model
+
+Okay so if you really are just doing benchmarking this one isn’t super important either, since it’ll be all set up for you by the SBML. There is actually
+a really nice video on this section by the COPASI people on their website,
+so go check it out
+##  Tasks
+This is where you tell COPASI how you want it to be modeled. Fair warning,
+I’m not sure what most of this stuff does in here, but I got benchmarking
+to work, so I’ll explain that.
+Under tasks it says "Time Course". As I understand it, this is the equiv-
+alent of Tellurium’s
+simulate(). On here you can specify the duration of
+the test, and most importantly, how many intervals. In the bottom right
+corner there are two buttons "Report" and "Output Assistant"
+For benchmarking, "Report" is most important. You will first have to
+create an approriate benchmarking report template, which is covered in the
+next section. After you have your report template, you can click the "Report"
+button and select it in the drop-down menu.
+After that, specify where you want it to be saved, and if you want it
+to append to the file or write over it. When you’re setting up the tests, it
+makes sense to leave "Append" unchecked because some of the tests may
+not be valid e.g.  incorrect interval ammount, etc.  However, it can be a
+handy tool if you want to run several tests and then process them all to get
+a distribution of times.
+
+##  Output Specifications
+
+The most important part of this section is to create a benchmarking re-
+port template, so click on "Report Templates" under Output Specifications.
+There should be a "New Report" box under the rest of the report templates.
+Click on it and give it an approriate name like "Benchmark"
+Now it will appear in the hierarchy under "Report Templates". Click on
+it, and you will see a button labeled "Item" to the left. This will add the
+columns to your output template. First, we want the real time so that we
+can benchmark it, so click on the time section->"real time". It should be
+placed at the top of table meaning that it will be the leftmost column
+You can add other columns, like the species to be able to verify that the
+test went correctly compared to other tests.
+
 # Sim Biology
 
 This is a MATLAB extension, and although it has a GUI that can be used to create and test models, we need to use the console interface to benchmark it. 
