@@ -4,6 +4,8 @@ We wanted to verify that Tellurium/Roadrunner is faster than competing modeling 
 
 # Results
 
+We did most of our testing with a rather large model that would put adequate stress on the software, namely [this model by Millard from 2016](https://wwwdev.ebi.ac.uk/biomodels/MODEL1505110000) of E. coli
+
 # Tellurium
 
 # COPASI
