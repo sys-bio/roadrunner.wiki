@@ -18,6 +18,25 @@ pip install libroadrunner
 # Visual Studio Requirements
 * You must have the message compiler `MC.exe` somewhere on your system. The Poco CMake script will search for it, but apparently does not use it. You can pass the path to any exe if `MC.exe` is not available.
 
+# RR directory
+
+You will want to create a directory to house the entire roadrunner build, including not just this repo but also the libroadrunner-deps repo and LLVM. You should start by creating this file structure somewhere not admin-locked
+
+```
+<prefix>
+├── build
+│   ├── llvm
+│   ├── libroadrunner-deps
+│   └── roadrunner
+├── install
+│   ├── llvm
+│   └── roadrunner
+├── source
+│   ├── llvm
+│   ├── libroadrunner-deps
+│   └── roadrunner
+```
+
 # Building libroadrunner's dependencies
 * Roadrunner has two sets of dependencies: LLVM and non-LLVM. LLVM can be built via a single CMake script. We also provide a single CMake script for building the rest of the dependencies.
 ## LLVM
