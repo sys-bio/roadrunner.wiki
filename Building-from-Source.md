@@ -31,10 +31,10 @@ You will want to create a directory to house the entire roadrunner build, includ
 ├── install
 │   ├── llvm
 │   └── roadrunner
-├── source
-│   ├── llvm
-│   ├── libroadrunner-deps
-│   └── roadrunner
+└── source
+    ├── llvm
+    ├── libroadrunner-deps
+    └── roadrunner
 ```
 
 # Building libroadrunner's dependencies
