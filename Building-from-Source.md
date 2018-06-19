@@ -37,6 +37,8 @@ You will want to create a directory to house the entire roadrunner build, includ
     └── roadrunner
 ```
 
+`<prefix>` is the path to the folder that you put all of this in. We will refer back to it when needed.
+
 # Building libroadrunner's dependencies
 * Roadrunner has two sets of dependencies: LLVM and non-LLVM. LLVM can be built via a single CMake script. We also provide a single CMake script for building the rest of the dependencies.
 ## LLVM
