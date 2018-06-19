@@ -39,18 +39,23 @@ You will want to create a directory to house the entire roadrunner build, includ
 
 `<prefix>` is the path to the folder that you put all of this in. We will refer back to it when needed.
 
+## Cloning the repositories
+There are three repositories: roadrunner, libroadrunner-deps, and llvm. Each of these should live in their respective folders under `<prefix>/source`. For now there will be nothing under `build` or `install`. Later we will put the CMake generated build files in `build`, and after compiling some components will be installed to `install`.
+
+If you don't know how to clone a repository from Github, now is a perfect time to learn. [Here](http://students.washington.edu/uwigem/18sp/documents/Drylab%20Unix-Shell-SSH-Git.pdf) is a good introduction to command line and Git
+
 # Building libroadrunner's dependencies
 * Roadrunner has two sets of dependencies: LLVM and non-LLVM. LLVM can be built via a single CMake script. We also provide a single CMake script for building the rest of the dependencies.
 ## LLVM
   * Right now, only **an edited version of LLVM 3.5.2** is supported. There are just a few small fixes to the LLVM source to get it to compile on Visual Studio greater than 2013. You can either [download it here](http://students.washington.edu/andrewhu/llvm-edit-3.5.2.zip) or you can read about the three lines of changes in [this issue (460)](https://github.com/sys-bio/roadrunner/issues/460)
-  * On Windows, you may have to change the LLVM install prefix to something other than Program Files
   * First, make sure that you have an up-to date version of CMake that has generators that correspond to the development 
 environment that you will be using. For example, if you use Visual Studio 2017, you will need CMake at least above 3.0
     * Fun note: If you do need to install a newer version of CMake, it won't uninstall the older version, so make sure you're not just using the old version again.
   * Make sure that you are using the same generators and compilers for all of the build process
   * (We recommend using CMake to do an out-of-source build of LLVM. Install it to a non-system-wide directory. The Roadrunner team never uses Autotools to compile LLVM.)
-  * Once again, make sure that the install prefix is not Program Files on Windows, it is possible that the binaries will not be installed there and will not throw an error.
+  * In CMake, change the `CMAKE_INSTALL_PREFIX` to `<prefix>/install/llvm`
   * After you have generated the build files for LLVM, build the `INSTALL` project.
+  * Once it is finished compiling, check `<prefix>/install/llvm/bin` and verify that `llvm-config` is there
 ## Non-LLVM
   * All dependencies other than LLVM are hosted in their own repository: https://github.com/sys-bio/libroadrunner-deps
   * Create a directory for storing Roadrunner files. This directory will be referred to as `<root>` hereafter.
