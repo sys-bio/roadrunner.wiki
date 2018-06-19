@@ -16,7 +16,7 @@ pip install libroadrunner
   * Since these instructions are platform-generic, you should have experience with your target toolchain. For example, if you are building using Visual Studio, you should know how to build the "INSTALL" target. Roadrunner supports three different toolchains (Visual Studio, Xcode, and Makefiles).
 
 # Visual Studio Requirements
-* You must have the message compiler `MC.exe` somewhere on your system. The Poco CMake script will search for it, but apparently does not use it. You can pass the path to any exe if `MC.exe` is not available.
+* You must have the message compiler `mc.exe` somewhere on your system. It is most likely under `C:\Program Files (x86)\Windows Kits`, so do a search there and be prepared to use the file path to that executable when building dependencies.
 
 # RR directory
 
