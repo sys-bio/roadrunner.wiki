@@ -1,4 +1,4 @@
-This guide assumes basic familiarity with git and CMake. Please consult other tutorials if you need more information on these tools.
+This guide assumes basic familiarity with git and command line. Please consult other tutorials if you need more information on these tools.
 
 # Other ways to obtain the software
 
