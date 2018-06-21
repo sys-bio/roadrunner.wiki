@@ -3,4 +3,5 @@
  * [Python Recipes](Python-Recipes)
  * [Building from Source](Building-from-Source)
    * [CMake Intro](CMake-Intro)
+   * [Current State of Development](Current-State-of-Development)
  * [Benchmarking](Benchmarking)
