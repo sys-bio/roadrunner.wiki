@@ -18,6 +18,9 @@ pip install libroadrunner
 # Visual Studio Requirements
 * You must have the message compiler `mc.exe` somewhere on your system. It is most likely under `C:\Program Files (x86)\Windows Kits`, so do a search there and be prepared to use the file path to that executable when building dependencies.
 
+# Common Errors
+* If you get error `LNK 2038: mismatch detected for '_ITERATOR_DEBUG_LEVEL'...` it's probably because one of the projects was built in Debug mode, and another in Release mode. They have different implementations of STL structures, so they are incompatible.
+
 # RR directory
 
 You will want to create a directory to house the entire roadrunner build, including not just this repo but also the libroadrunner-deps repo and LLVM. You should start by creating this file structure somewhere not admin-locked
