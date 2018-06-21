@@ -69,6 +69,10 @@ environment that you will be using. For example, if you use Visual Studio 2017, 
 CMAKE_BUILD_TYPE=Release
 CMAKE_INSTALL_PREFIX=<root>/install/roadrunner
 ```
+  * If you are on Windows, you **will need to pass in the path to your `mc.exe`** You can find it under `C:\Program Files(x86)\Windows Kits\` in one of the directories. Try searching, and you should find it.
+```
+CMAKE_MC_COMPILER=C:/Program Files (x86)/Windows Kits/[SOME OS NUMBER]/bin/x64/mc.exe
+```
   * Build and install the project. For Visual Studio, run the INSTALL target. For Xcode, select the install target and hit run. For a Makefile build, run `make install`.
 
 # Building Roadrunner
