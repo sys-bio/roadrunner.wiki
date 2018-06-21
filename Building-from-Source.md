@@ -59,6 +59,8 @@ environment that you will be using. For example, if you use Visual Studio 2017, 
   * In CMake, change the `CMAKE_INSTALL_PREFIX` to `<prefix>/install/llvm`
   * After you have generated the build files for LLVM, build the `INSTALL` project.
   * Once it is finished compiling, check `<prefix>/install/llvm/bin` and verify that `llvm-config` is there
+### Checklist
+- [ ] `CMAKE_INSTALL_PREFIX` set to `<prefix>/install/llvm`
 ## Non-LLVM
   * All dependencies other than LLVM are hosted in their own repository: https://github.com/sys-bio/libroadrunner-deps
   * Create a directory for storing Roadrunner files. This directory will be referred to as `<root>` hereafter.
@@ -75,6 +77,12 @@ CMAKE_MC_COMPILER=C:/Program Files (x86)/Windows Kits/[SOME OS NUMBER]/bin/x64/m
 ```
   * Build and install the project. For Visual Studio, run the INSTALL target. For Xcode, select the install target and hit run. For a Makefile build, run `make install`.
 
+### Checklist
+- [ ] `LLVM_CONFIG` set to the appropriate path (see above)
+- [ ] `CMAKE_INSTALL_PREFIX` set to `<prefix>/install/roadrunner`
+- [ ] `CMAKE_BUILD_TYPE` set to Release
+
+
 # Building Roadrunner
 * Navigate to `<root>/source` and run `git clone git@github.com:sys-bio/roadrunner.git`
 * Create a directory `<root>/build/roadrunner` and run CMake with your desired generator (Makefiles, XCode, or Visual Studio). The generator should be the same as the one used for the dependencies. Select `<root>/source/roadrunner` as your source directory. Set the following options:
@@ -89,6 +97,10 @@ LIBSBML_LIBRARY=<absolute-path-to-libsbml>               # May need to be set ma
 LIBSBML_STATIC_LIBRARY=<absolute-path-to-static-libsbml> # May need to be set manually
 ```
    * To find the llvm-config executable, it may be in `C:\tmp\llvm-3.5.2\llvm-3.5.2.src\bin\Release\bin`
+
+### Checklist
+- [ ] `THIRD_PARTY_INSTALL` set to `<prefix>/install/roadrunner`
+### Building Python
 * To build the Python wrapper, add the following options. These paths will, in general, be different across systems. Therefore, please make note of how your specific Python installation is configured and substitute the appropriate paths for the interpreter, library, and include directory below. If you are using Python3, this information may be easily obtained from the [sysconfig](https://docs.python.org/3/library/sysconfig.html) module.
 * Note that each of the Python paths **must be linked to the same installation**, even if they are both 2.7 or 3.4, if you have multiple Python installations, please verify that these paths have the same prefix.
 ```
