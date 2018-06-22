@@ -111,3 +111,7 @@ PYTHON_INCLUDE_DIR=/path/to/python/include/dir
 ```
 * Build and install the project. For Visual Studio, run the INSTALL target. For Xcode, select the install target and hit run. For a Makefile build, run `make install`.
 * You can verify that your `roadrunner.py` and `_roadrunner.pyd` were correctly compiled, using a pre-built Spyder for Tellurium distribution. If you look in the Tellurium install directory under, `python-2.7.13.amd64/Lib/site-packages/roadrunner`, you should find those two files. Save a copy of them, and copy your compiled versions into that directory. If you start Tellurium, and can run a model fine, then you have correctly built the Python wrapper.
+
+### Tests
+
+If you want to run the tests, make sure that you have `BUILD_TESTS` on in CMake
