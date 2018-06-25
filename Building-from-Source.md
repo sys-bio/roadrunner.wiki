@@ -114,4 +114,4 @@ PYTHON_INCLUDE_DIR=/path/to/python/include/dir
 
 ### Tests
 
-If you want to run the tests, make sure that you have `BUILD_TESTS` on in CMake
+If you want to run the tests, make sure that you have `BUILD_TESTS` and `BUILD_TEST_TOOLS` on in CMake
