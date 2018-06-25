@@ -114,4 +114,4 @@ PYTHON_INCLUDE_DIR=/path/to/python/include/dir
 
 ### Tests
 
-If you want to run the tests, make sure that you have `BUILD_TESTS` and `BUILD_TEST_TOOLS` on in CMake
+If you want to run the tests, make sure that you have `BUILD_TESTS` and `BUILD_TEST_TOOLS` on in CMake. You'll be looking for an executable called `run_test_suite`. If you don't have a roadrunner.conf file, you can still run the tests, just set the appropriate command line arguments shown.
