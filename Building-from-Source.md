@@ -114,8 +114,14 @@ PYTHON_INCLUDE_DIR=/path/to/python/include/dir
 
 ### Tests
 
-If you want to run the tests, make sure that you have `BUILD_TESTS` and `BUILD_TEST_TOOLS` on in CMake. You'll be looking for an executable called `run_test_suite`. If you don't have a roadrunner.conf file, you can still run the tests, just set the appropriate command line arguments shown.
+If you want to run the tests, make sure that you have `BUILD_TESTS` and `BUILD_TEST_TOOLS` on in CMake. You'll be looking for an executable called `run_test_suite`. 
+
+If you want to debug it, you have to build LLVM and dependencies in Debug settings, too.
+
+If you don't have a roadrunner.conf file, you can still run the tests, just set the appropriate command line arguments shown.
 
 I'm going to write down the arguments like by the end of today, bug me if they're not here lol
 
 You may need to download newer versions of the libsbml test suite, since they haven't been updated in a while. You can find them at sbml.org (which is down for the time being but should be up shortly), and they will replace `models/sbml-test-suite/cases/semantic`
+
+Make sure that you are installing the newly built files before debugging!
