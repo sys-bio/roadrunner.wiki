@@ -2,6 +2,7 @@
  * [Plotting Examples](Plotting-Examples)
  * [Python Recipes](Python-Recipes)
  * [Building from Source](Building-from-Source)
+   * [Building Tests](Building-Tests)
    * [CMake Intro](CMake-Intro)
    * [Current State of Development](Current-State-of-Development)
  * [Benchmarking](Benchmarking)
