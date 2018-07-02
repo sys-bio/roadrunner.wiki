@@ -114,7 +114,7 @@ PYTHON_INCLUDE_DIR=/path/to/python/include/dir
 
 ### Tests
 
-If you want to run the tests, make sure that you have `BUILD_TESTS` and `BUILD_TEST_TOOLS` on in CMake. You'll be looking for an executable called `run_test_suite`. 
+If you want to run the tests, make sure that you have `BUILD_TESTS` and `BUILD_TEST_TOOLS` on in CMake. You'll be looking for an executable called `run_test_suite`. If you forget to turn on `BUILD_TESTS` it will build the executable, but complain at run time.
 
 If you want to debug it, you have to build LLVM and dependencies in Debug settings, too.
 
