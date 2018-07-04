@@ -105,6 +105,7 @@ LIBSBML_STATIC_LIBRARY=<absolute-path-to-static-libsbml> # May need to be set ma
 * Note that each of the Python paths **must be linked to the same installation**, even if they are both 2.7 or 3.4, if you have multiple Python installations, please verify that these paths have the same prefix.
 * You will also have to install the SWIG executable and link to it in CMake
 * Building the Python wrapper in Debug mode is difficult because it wants to look for Python debug libraries and you may not have those
+* Sometimes you may have some trouble with your specific installation of Python, but if you have Spyder for Tellurium installed you can always compile against Tellurium's Python installation and you probably won't get Tellurium specific errors
 ```
 BUILD_PYTHON=ON
 PYTHON_EXECUTABLE=/path/to/python-interp
