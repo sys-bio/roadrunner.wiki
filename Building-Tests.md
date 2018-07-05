@@ -6,7 +6,8 @@ If you want to debug it, you have to build LLVM and dependencies in Debug settin
 
 If you don't have a roadrunner.conf file, you can still run the tests, just set the appropriate command line arguments shown.
 
-I'm going to write down the arguments like by the end of today, bug me if they're not here lol
+`./run_test_suite.exe -m ../../../source/roadrunner/models/sbml-test-suite/ -r out/tests.out -t out/`
+
 
 You may need to download newer versions of the libsbml test suite, since they haven't been updated in a while. You can find them at sbml.org (which is down for the time being but should be up shortly), and they will replace `models/sbml-test-suite/cases/semantic`
 
