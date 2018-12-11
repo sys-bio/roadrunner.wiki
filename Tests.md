@@ -10,6 +10,7 @@ If you don't have a roadrunner.conf file, you can still run the tests, just set 
 
 `./run_test_suite.exe -m ../../../source/roadrunner/models/sbml-test-suite/ -r out/tests.out -t out/`
 
+Also, you need to **create the `out/` folder**
 
 You may need to download newer versions of the libsbml test suite, since they haven't been updated in a while. You can find them at sbml.org (which is down for the time being but should be up shortly), and they will replace `models/sbml-test-suite/cases/semantic`
 
