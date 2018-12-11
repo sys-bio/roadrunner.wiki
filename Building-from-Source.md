@@ -42,6 +42,10 @@ You will want to create a directory to house the entire roadrunner build, includ
 
 `<prefix>` is the path to the folder that you put all of this in. We will refer back to it when needed.
 
+## Space requirements
+
+Building LLVM, roadrunner, and its dependencies can take over 10 GB for both Release and Debug build files
+
 ## Cloning the repositories
 There are three repositories: roadrunner, libroadrunner-deps, and llvm. Each of these should live in their respective folders under `<prefix>/source`. For now there will be nothing under `build` or `install`. Later we will put the CMake generated build files in `build`, and after compiling some components will be installed to `install`.
 
