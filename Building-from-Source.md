@@ -19,7 +19,7 @@ pip install libroadrunner
 * You must have the message compiler `mc.exe` somewhere on your system. It is most likely under `C:\Program Files (x86)\Windows Kits`, so do a search there and be prepared to use the file path to that executable when building dependencies.
 
 # Common Errors
-* If you get error `LNK 2038: mismatch detected for '_ITERATOR_DEBUG_LEVEL'...` it's probably because one of the projects was built in Debug mode, and another in Release mode. You probably want everything on Release mode. They have different implementations of STL structures, so they are incompatible.
+* If you get error `LNK 2038: mismatch detected for '_ITERATOR_DEBUG_LEVEL'...` it's probably because one of the projects was built in Debug mode, and another in Release mode. `2` is debug, and `0` is release. You probably want everything on Release mode. They have different implementations of STL structures, so they are incompatible. 
 
 # RR directory
 
