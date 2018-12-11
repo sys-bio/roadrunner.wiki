@@ -92,6 +92,9 @@ CMAKE_MC_COMPILER=C:/Program Files (x86)/Windows Kits/[SOME OS NUMBER]/bin/x64/m
 - [ ] `CMAKE_INSTALL_PREFIX` set to `<prefix>/install/roadrunner`
 - [ ] `CMAKE_BUILD_TYPE` set to Release
 
+After opening the solution (Visual Studio)
+- [ ] Double check that it's on Release build, for some reason it wasn't working for me
+
 
 # Building Roadrunner
 * Navigate to `<root>/source` and run `git clone git@github.com:sys-bio/roadrunner.git`
