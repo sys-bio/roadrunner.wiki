@@ -46,6 +46,8 @@ You will want to create a directory to house the entire roadrunner build, includ
 
 Building LLVM can take over 25 GB for both Release and Debug build files
 
+Building the entire project: LLVM, roadrunner, and its dependencies for Debug and Release takes about 35 GB in total including source, build files, and installation directory 
+
 ## Cloning the repositories
 There are three repositories: roadrunner, libroadrunner-deps, and llvm. Each of these should live in their respective folders under `<prefix>/source`. For now there will be nothing under `build` or `install`. Later we will put the CMake generated build files in `build`, and after compiling some components will be installed to `install`.
 
