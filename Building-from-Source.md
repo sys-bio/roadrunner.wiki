@@ -57,8 +57,11 @@ If you don't know how to clone a repository from Github, now is a perfect time t
 
 # Building libroadrunner's dependencies
 * Roadrunner has two sets of dependencies: LLVM and non-LLVM. LLVM can be built via a single CMake script. We also provide a single CMake script for building the rest of the dependencies.
+
 ## LLVM
 Note, this wiki is in the process of being updated, but LLVM 6.0 support is coming. Word of advice, if you need to build LLVM, start with release because it's much faster
+
+Here are pre-built windows LLVM-6 libraries: 
 
   * Right now, only **an edited version of LLVM 3.5.2** is supported. There are just a few small fixes to the LLVM source to get it to compile on Visual Studio greater than 2013. You can either [download it here](http://students.washington.edu/andrewhu/llvm-edit-3.5.2.zip) or you can read about the three lines of changes in [this issue (460)](https://github.com/sys-bio/roadrunner/issues/460)
   * First, make sure that you have an up-to date version of CMake that has generators that correspond to the development 
