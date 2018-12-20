@@ -5,4 +5,5 @@
    * [Tests](Tests)
    * [CMake Intro](CMake-Intro)
    * [Current State of Development](Current-State-of-Development)
+ * [Internals](Internals)
  * [Benchmarking](Benchmarking)
