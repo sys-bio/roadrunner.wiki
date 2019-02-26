@@ -9,4 +9,4 @@
    * [LLVM](LLVM)
  * [Benchmarking](Benchmarking)
  * [Road Map](Road-Map)
-   * [Migrating from C++](Migrating-from-C++)
+   * [Migrating from CXX](Migrating-from-CXX)
