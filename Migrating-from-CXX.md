@@ -7,7 +7,7 @@ There several possibilities that we were playing with
 * No performance tradeoffs as there is no runtime or GC.
 * Guaranteed memory safety through language semantics (no performance tradeoff)
 * Guaranteed thread safety without runtime
-* No more crazy link-time errors, and great dependency management thanks to `cargo`
+* No more CMake or crazy link-time errors, and great dependency management thanks to `cargo`
 
 ## Cons
 
