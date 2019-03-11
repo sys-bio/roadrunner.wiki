@@ -7,11 +7,12 @@ There several possibilities that we were playing with
 * No performance tradeoffs as there is no runtime or GC.
 * Guaranteed memory safety through language semantics (no performance tradeoff)
 * Guaranteed thread safety without runtime
+* No more crazy link-time errors, and great dependency management thanks to `cargo`
 
 ## Cons
 
 * Compile time can be slower than C++
-* Tooling is still being developed
+* Tooling (IDE plug-ins, incremental compilation) is still being developed
 * Foreign function interface can only use C bindings
 
 ## Migration Plan
