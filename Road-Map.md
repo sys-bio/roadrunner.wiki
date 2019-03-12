@@ -12,9 +12,15 @@ We want to decrease the C++ complexity bloat as much possible. Some things are o
 
 Using a C++ linter will automatically tell you if you violate style guide rules. The Google one is popular, but we may want to use some custom rules.
 
-### Redesigns
+## Redesigns
 
-There are some specific design rewrites I would like to make such as changing LLVMModelData
+### LLVMModelData
+
+This size of LLVMModelData should *not* be unknown at compile time as it is now with the `data[0]` hack. I suggest changing the data fields to a set of pointers to arrays that contain the data
+
+### Curiously Recurring Template Pattern (CRTP)
+
+CRTP is used in SetValuesCodeGen, and possibly in other places. I would like to investigate if we could get the same performance out of some other, more readable design. It's only used in like 3 files, but those files are frequently hotspots for debugging and it takes a lot of effort to understand what is going on. At the very least, they should be better documented and explain CRTP.
 
 ## Features
 
