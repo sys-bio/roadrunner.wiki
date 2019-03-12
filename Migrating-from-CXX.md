@@ -24,6 +24,8 @@ We'll see how much of a headache it is to wrap the C++ in C and vice-versa. With
 
 One thing to note, it may be difficult migrating classes that inherit (e.g. GillespieIntegrator from Integrator) because C++ classifies these as non-POD (plain old data) types, meaning that their layout is less defined. We could copy the data into a POD type, so that it can be passed across the FFI barrier, but this is makes it costly to use FFI. Of course, this cost will be removed entirely if the entire class is transitioned to Rust.
 
+Once we're confident in the build/link system, we can start on a bigger module. I think the best candidate long term is to replace the `LLVMExecutableModel` with a `RustExecutableModel`. The Rust implementation would also use implementation, just through calls to the LLVM-C bindings
+
 ## Build System
 
 Rust has a very robust build infrastructure in `cargo`. It's cross platform and easy to set up. It can emit static libraries (`.lib`/`.a`), which will then be linked into rr by the C++ compiler.
