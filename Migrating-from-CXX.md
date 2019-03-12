@@ -6,7 +6,7 @@ There several possibilities that we were playing with
 
 * No performance tradeoffs as there is no runtime or GC.
 * Guaranteed memory safety through language semantics (no performance tradeoff)
-* Guaranteed thread safety without runtime
+* Guaranteed thread safety without runtime, meaning that we can safely make roadrunner faster!
 * Eliminates null pointer deferences and integer over/underflow
 * No more CMake or crazy link-time errors, and great dependency management thanks to `cargo`
 
