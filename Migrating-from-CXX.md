@@ -13,7 +13,7 @@ There several possibilities that we were playing with
 ## Cons
 
 * Compile time can be slower than C++
-* Tooling (IDE plug-ins, incremental compilation) is still being developed
+* Tooling (IDE plug-ins, compile times) and LLVM bindings are still being developed
 * Foreign function interface can only use C bindings
 
 ## Migration Plan
@@ -27,3 +27,7 @@ One thing to note, it may be difficult migrating classes that inherit (e.g. Gill
 ## Build System
 
 Rust has a very robust build infrastructure in `cargo`. It's cross platform and easy to set up. It can emit static libraries (`.lib`/`.a`), which will then be linked into rr by the C++ compiler.
+
+## LLVM Bindings
+
+The Rust project itself has yet to expose their LLVM bindings, but the iron-llvm project looks like it works, at least for kaleidoscope, which has a JIT compiler. We could try to make a `RustExectuableModel` that uses its LLVM-bindings, and that would be most of the work of migrating roadrunner, honestly.
