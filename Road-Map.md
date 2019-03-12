@@ -14,6 +14,17 @@ Using a C++ linter will automatically tell you if you violate style guide rules.
 
 ## Redesigns
 
+### Modularization
+
+The code is really hard to understand and navigate right now, because it's not well separated into modules. For example, there are now three main sections of code just looking at files: `source/`, `source/llvm`, and `source/rr*`. In reality, I have no idea if the rr-prefix has any meaning, we should maybe rename those files. 
+
+After understanding the code more, I see several modules that should be separated more visibly
+
+* ExecutableModel (containing all LLVM code)
+* Integrators
+* Python interface (SWIG)
+* Testing/CLI
+
 ### LLVMModelData
 
 This size of LLVMModelData should *not* be unknown at compile time as it is now with the `data[0]` hack. I suggest changing the data fields to a set of pointers to arrays that contain the data
