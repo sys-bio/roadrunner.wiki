@@ -29,6 +29,10 @@ After understanding the code more, I see several modules that should be separate
 
 This size of LLVMModelData should *not* be unknown at compile time as it is now with the `data[0]` hack. I suggest changing the data fields to a set of pointers to arrays that contain the data
 
+### Prune Dependencies
+
+C++ dependency management sucks, so we're trying to move away from using things like Poco::Variant that we could implement ourselves.
+
 ### Curiously Recurring Template Pattern (CRTP)
 
 CRTP is used in SetValuesCodeGen, and possibly in other places. I would like to investigate if we could get the same performance out of some other, more readable design. It's only used in like 3 files, but those files are frequently hotspots for debugging and it takes a lot of effort to understand what is going on. At the very least, they should be better documented and explain CRTP.
