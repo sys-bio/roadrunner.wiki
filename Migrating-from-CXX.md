@@ -13,7 +13,8 @@ There several possibilities that we were playing with
 ## Cons
 
 * Compile time can be slower than C++
-* Tooling (IDE plug-ins, compile times) and LLVM bindings are still being developed
+* Tooling (IDE plug-ins, compile times) going strong, but room for improvement
+* Safe LLVM bindings are still being developed
 * Foreign function interface can only use C bindings
 
 ## Migration Plan
@@ -24,7 +25,9 @@ We'll see how much of a headache it is to wrap the C++ in C and vice-versa. With
 
 One thing to note, it may be difficult migrating classes that inherit (e.g. GillespieIntegrator from Integrator) because C++ classifies these as non-POD (plain old data) types, meaning that their layout is less defined. We could copy the data into a POD type, so that it can be passed across the FFI barrier, but this is makes it costly to use FFI. Of course, this cost will be removed entirely if the entire class is transitioned to Rust.
 
-Once we're confident in the build/link system, we can start on a bigger module. I think the best candidate long term is to replace the `LLVMExecutableModel` with a `RustExecutableModel`. The Rust implementation would also use implementation, just through calls to the LLVM-C bindings
+Once we're confident in the build/link system, we can start on a bigger module. I think the best candidate long term is to replace the `LLVMExecutableModel` with a `RustExecutableModel`. The Rust implementation would also use LLVM, just through calls to the LLVM-C bindings.
+
+One paint point might be using the llvm-sys bindings because they are largely unsafe. If no one makes safe bindings soon, we can just migrate to the unsafe bindings, and if stuff breaks, then it's not Rust's fault. We can hopefully add some safe abstractions in as needed
 
 ## Build System
 
