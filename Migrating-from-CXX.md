@@ -39,12 +39,14 @@ You can time the nightly compiler by passing in `-Z time-passes`
 
 ### Faster Linking
 
-Cargo ships with the LLVM linking infrastructure `lld` and its Windows variant `lld-link`. You can use this by adding it to your user's `.cargo/config` file, assuming that `x86_64-windows-msvc` was your triple.
+Cargo ships with the LLVM linking infrastructure `lld` and its Windows variant `lld-link`. You can use this by adding it to your user's `.cargo/config` file, assuming that `x86_64-pc-windows-msvc` was your triple. Remember the `pc` part!
 
 ```toml
-[target.x86_64-windows-msvc]
-linker = "lld-link"
+[target.x86_64-pc-windows-msvc]
+linker = "C:\\path\\to\\lld-link"
 ```
+
+A small test compiling `llvm-sys` with examples shortened build time from 5 min to 4 min.
 
 ## LLVM Bindings
 
