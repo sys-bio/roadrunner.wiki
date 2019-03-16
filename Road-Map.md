@@ -29,6 +29,10 @@ After understanding the code more, I see several modules that should be separate
 
 This size of LLVMModelData should *not* be unknown at compile time as it is now with the `data[0]` hack. I suggest changing the data fields to a set of pointers to arrays that contain the data
 
+### LLVM Output Logging
+
+So, I'm not entirely sure how much speedup the LLVMModelData hack gets, in part because I'm not sure how much LLVM code is actually JIT'd and how frequently it interacts with the model data. Either way, the LLVM code is completely frozen until we get some diagnostics about what is actually happening and we can make informed decisions about how to balance between optimization and maintainability.
+
 ### Prune Dependencies
 
 C++ dependency management sucks, so we're trying to move away from using things like Poco::Variant that we could implement ourselves.
