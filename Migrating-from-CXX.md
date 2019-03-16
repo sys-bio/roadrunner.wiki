@@ -33,6 +33,15 @@ One paint point might be using the llvm-sys bindings because they are largely un
 
 Rust has a very robust build infrastructure in `cargo`. It's cross platform and easy to set up. It can emit static libraries (`.lib`/`.a`), which will then be linked into rr by the C++ compiler.
 
+### Faster Linking
+
+Cargo ships with the LLVM linking infrastructure `lld` and its Windows variant `lld-link`. You can use this by adding it to your user's `.cargo/config` file, assuming that `x86_64-windows-msvc` was your triple.
+
+```toml
+[target.x86_64-windows-msvc]
+linker = "lld-link"
+```
+
 ## LLVM Bindings
 
 The Rust project itself has yet to expose their LLVM bindings, but the iron-llvm project looks like it works, at least for kaleidoscope, which has a JIT compiler. We could try to make a `RustExectuableModel` that uses its LLVM-bindings, and that would be most of the work of migrating roadrunner, honestly.
