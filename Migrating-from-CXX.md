@@ -36,3 +36,11 @@ Rust has a very robust build infrastructure in `cargo`. It's cross platform and 
 ## LLVM Bindings
 
 The Rust project itself has yet to expose their LLVM bindings, but the iron-llvm project looks like it works, at least for kaleidoscope, which has a JIT compiler. We could try to make a `RustExectuableModel` that uses its LLVM-bindings, and that would be most of the work of migrating roadrunner, honestly.
+
+### `llvm-sys`
+
+I had to make cargo link to `msvcrtd.lib` when building debug (haven't tried release mode yet). I did that by adding this to the build.rs
+
+```rust
+println!("cargo:rustc-link-lib={}", "msvcrtd");
+```
