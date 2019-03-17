@@ -41,6 +41,8 @@ C++ dependency management sucks, so we're trying to move away from using things 
 
 CRTP is used in SetValuesCodeGen, and possibly in other places. I would like to investigate if we could get the same performance out of some other, more readable design. It's only used in like 3 files, but those files are frequently hotspots for debugging and it takes a lot of effort to understand what is going on. At the very least, they should be better documented and explain CRTP.
 
+NOTE: Rust can do CRTP automatically thanks to type inference. Check out an example of explicit CRTP in [C++](https://www.godbolt.org/z/tPz7Ym) vs implict CRTP in [Rust](https://www.godbolt.org/z/hr5-X0) (turn demangle off to prove that it's calling different interface()'s)
+
 ## Features
 
 * Direct access to the model data to change it during execution
