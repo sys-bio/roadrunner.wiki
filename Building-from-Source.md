@@ -74,6 +74,7 @@ environment that you will be using. For example, if you use Visual Studio 2017, 
   * Once it is finished compiling, check `<prefix>/install/llvm/bin` and verify that `llvm-config` is there
 ### Checklist
 - [ ] `CMAKE_INSTALL_PREFIX` set to `<prefix>/install/llvm`
+- [ ] `LLVM_TARGETS_TO_BUILD` set to `X86`
 ## Non-LLVM
   * All dependencies other than LLVM are hosted in their own repository: https://github.com/sys-bio/libroadrunner-deps
   * Create a directory for storing Roadrunner files. This directory will be referred to as `<root>` hereafter.
