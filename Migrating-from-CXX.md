@@ -9,6 +9,7 @@ There several possibilities that we were playing with
 * Guaranteed thread safety without runtime, meaning that we can safely make roadrunner faster!
 * Eliminates null pointer deferences and integer over/underflow
 * No more CMake or crazy link-time errors, and great dependency management thanks to `cargo`
+* Get inlining from CRTP for free (compiler optimization)
 
 ## Cons
 
