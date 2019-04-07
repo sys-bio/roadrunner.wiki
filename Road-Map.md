@@ -1,5 +1,9 @@
 # 2019
 
+## Random To-Dos
+
+* Fix the Building From Source page for `libroadrunner-deps`. In particular the part about MC.exe and which branch of libroadrunner-deps to use
+
 ## Documentation
 
 We need a better high level overview, as well as a guide about how the roadrunner pipeline works.
