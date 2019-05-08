@@ -20,6 +20,8 @@ There several possibilities that we were playing with
 
 ## Migration Plan
 
+EDIT: I have a new idea about getting rid of SWIG using the cpython library in Rust and using procedural macros to automatically generate bindings and hopefully automatically generate the python module loader. Talk to me about it if we want to do it. 
+
 I was thinking of taking a part of the codebase that is relatively isolated like `source/C` and turning some of that into Rust. Because nobody ever touches or uses it, it shouldn't cause development headaches.
 
 We'll see how much of a headache it is to wrap the C++ in C and vice-versa. With something like StringListContainer, we could just replace the entire class with C calls to the Rust class and treat it as an ADT.
