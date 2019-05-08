@@ -20,39 +20,7 @@ There several possibilities that we were playing with
 
 ## Migration Plan
 
-EDIT: I have a new idea about getting rid of SWIG using the cpython library in Rust and using procedural macros to automatically generate bindings and hopefully automatically generate the python module loader. Basically, you use procedural attribute macros to generate Python code thinly wrapping the Rust code, like so
-
-```rust
-#[python]
-fn count_doubles(val: &str) -> u64 {
-    let mut total = 0u64;
-
-    for (c1, c2) in val.chars().zip(val.chars().skip(1)) {
-        if c1 == c2 {
-            total += 1;
-        }
-    }
-
-    total
-}
-
-// The attribute macro will generate this:
-/*
-fn Pycount_doubles(_py: Python, val: &str) -> PyResult<u64> {
-    let mut total = 0u64;
-
-    for (c1, c2) in val.chars().zip(val.chars().skip(1)) {
-        if c1 == c2 {
-            total += 1;
-        }
-    }
-
-    Ok(total)
-}
-*/
-```
-
-This takes out most of the busy work of creating wrappings and in the cases where you do need some specific Python optimizations, then they can do it by hand.
+EDIT: I have a new idea about getting rid of SWIG using the [PyO3 library](https://github.com/PyO3/pyo3) in Rust. This will bring everything for roadrunner into one language and one set of tools: Rust
 
 ---
 
