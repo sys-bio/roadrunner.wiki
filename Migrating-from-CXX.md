@@ -59,7 +59,7 @@ Compiling Inkwell with examples takes 7 min using `lld-link`
 
 ## LLVM Bindings
 
-The Rust project itself has yet to expose their LLVM bindings, but the iron-llvm project looks like it works, at least for kaleidoscope, which has a JIT compiler. We could try to make a `RustExectuableModel` that uses its LLVM-bindings, and that would be most of the work of migrating roadrunner, honestly.
+The Rust project itself has yet to expose their LLVM bindings, but inkwell is the best attempt at making safe LLVM bindings. Unfortunately, due to the nature of building a JIT compiler, we will still have to use unsafe with the JIT'd functions.
 
 ### `llvm-sys`
 
