@@ -7,7 +7,7 @@ There several possibilities that we were playing with
 * No performance tradeoffs as there is no runtime or GC.
 * Guaranteed memory safety through language semantics (no performance tradeoff)
 * Guaranteed thread safety without runtime, meaning that we can safely make roadrunner faster!
-* Eliminates null pointer deferences and integer over/underflow
+* Eliminates null pointer deferences, index out of bounds, and integer over/underflow
 * No more CMake or crazy link-time errors, and great dependency management thanks to `cargo`
 * No more Poco thanks to the library ecosystem supported by `crates.io`
 * Get inlining from CRTP for free (compiler optimization)
