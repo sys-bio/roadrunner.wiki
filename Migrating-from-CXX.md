@@ -9,13 +9,15 @@ There several possibilities that we were playing with
 * Guaranteed thread safety without runtime, meaning that we can safely make roadrunner faster!
 * Eliminates null pointer deferences and integer over/underflow
 * No more CMake or crazy link-time errors, and great dependency management thanks to `cargo`
+* No more Poco thanks to the library ecosystem supported by `crates.io`
 * Get inlining from CRTP for free (compiler optimization)
+* Python interop through libraries like PyO3 supported by the Rust procedural macro system
 
 ## Cons
 
 * Compile time can be slower than C++
-* Tooling (IDE plug-ins, compile times) going strong, but room for improvement
-* Safe LLVM bindings are still being developed
+* Tooling (IDE plug-ins, compile times) have room for improvement
+* Safe LLVM bindings (inkwell) are good, but still being developed
 * Foreign function interface can only use C bindings
 
 ## Migration Plan
