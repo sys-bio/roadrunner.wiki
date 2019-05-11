@@ -27,7 +27,11 @@ cmake -G Ninja ..\..\source\libroadrunner-deps
 
 CMake won't be able to find tools like `mc` and `cl`. You can't just add them to your path either because their path includes the Visual Studio version number, so when you upgrade you will still be using the old tooling (or worse).
 
-Instead, run that same command under the Developer Command Line. You can search for it under the start menu. It's just a batch script that sets up environment variables with the correct versions of MSVC tools.
+Instead, run that same command under the Developer Command Line. You can search for it under the start menu. It's just a batch script that sets up environment variables with the correct versions of MSVC tools. Then run the CMake build command:
+
+```
+cmake --build . --config Release
+```
 
 # Visual Studio Requirements
 * You must have the message compiler `mc.exe` somewhere on your system. It is most likely under `C:\Program Files (x86)\Windows Kits`, so do a search there and be prepared to use the file path to that executable when building dependencies.
