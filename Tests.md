@@ -17,3 +17,7 @@ Also, you need to **create the `out/` folder**
 You may need to download newer versions of the libsbml test suite, since they haven't been updated in a while. You can find them at sbml.org (which is down for the time being but should be up shortly), and they will replace `models/sbml-test-suite/cases/semantic`
 
 Make sure that you are installing the newly built files before debugging! If Visual Studio tells you that roadrunner or another project is out of date before debugging and you just click build, then it won't install it :(
+
+## Visual Studio
+
+Set `run_test_suite` to the default project and then click the debug play button. Also, add the appropriate command line arguments to the arguments section of the properties page of the project
