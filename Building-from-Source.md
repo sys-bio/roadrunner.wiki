@@ -27,7 +27,7 @@ cmake -G Ninja ..\..\source\libroadrunner-deps
 
 CMake won't be able to find tools like `mc` and `cl`. You can't just add them to your path either because their path includes the Visual Studio version number, so when you upgrade you will still be using the old tooling (or worse).
 
-Instead, run that same command under the Developer Command Line. You can search for it under the start menu. It's just a batch script that sets up environment variables with the correct versions of MSVC tools. Then run the CMake build command:
+Instead, run that same command under the Developer Command Line. You need to make sure that it's the correct command line for your target. So, if you're on a 64-bit, you need to run the x64 Native Developer Command Line. You can achieve the same thing by just running `vcvarsall.bat` with the appropriate argument (e.g. `x64`), which will set the appropriate environment variables. It's just a batch script that sets up environment variables with the correct versions of MSVC tools. Then run the CMake build command:
 
 ```
 cmake --build . --config Release
