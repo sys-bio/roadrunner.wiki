@@ -15,6 +15,20 @@ pip install libroadrunner
     * If you are not familiar with CMake, check out [our intro to CMake](https://github.com/sys-bio/roadrunner/wiki/CMake-Intro)
   * Since these instructions are platform-generic, you should have experience with your target toolchain. For example, if you are building using Visual Studio, you should know how to build the "INSTALL" target. Roadrunner supports three different toolchains (Visual Studio, Xcode, and Makefiles).
 
+# Release Builds
+
+You may want to build the release version without the Visual Studio or other IDE setup that CMake gives you or because other tools like Ninja can parallelize builds faster. On windows this can be a tiny bit tricky if you want to use the MSVC toolchain. 
+
+If you run CMake from the command line, like with
+
+```
+cmake -G Ninja ..\..\source\libroadrunner-deps
+```
+
+CMake won't be able to find tools like `mc` and `cl`. You can't just add them to your path either because their path includes the Visual Studio version number, so when you upgrade you will still be using the old tooling (or worse).
+
+Instead, run that same command under the Developer Command Line. You can search for it under the start menu. It's just a batch script that sets up environment variables with the correct versions of MSVC tools.
+
 # Visual Studio Requirements
 * You must have the message compiler `mc.exe` somewhere on your system. It is most likely under `C:\Program Files (x86)\Windows Kits`, so do a search there and be prepared to use the file path to that executable when building dependencies.
 
