@@ -24,6 +24,8 @@ There several possibilities that we were playing with
 
 EDIT: I have a new idea about getting rid of SWIG using the [PyO3 library](https://github.com/PyO3/pyo3) in Rust. This will bring everything for roadrunner into one language and one set of tools: Rust
 
+Also, we can make the Rust to C++ FFI much better by having one FFI function per class that takes an enum (tagged union in C++) that is tagged based on which function to invoke in Rust and containing all the extra parameter data in the enum as arguments.
+
 ---
 
 I was thinking of taking a part of the codebase that is relatively isolated like `source/C` and turning some of that into Rust. Because nobody ever touches or uses it, it shouldn't cause development headaches.
