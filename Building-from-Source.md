@@ -104,7 +104,7 @@ environment that you will be using. For example, if you use Visual Studio 2017, 
   * All dependencies other than LLVM are hosted in their own repository: https://github.com/sys-bio/libroadrunner-deps
   * Create a directory for storing Roadrunner files. This directory will be referred to as `<root>` hereafter.
   * Create a directory `<root>/source` and run `git clone git@github.com:sys-bio/libroadrunner-deps.git` within this directory
-  * Create a directory `<root>/build/libroadrunner-deps` and change to this directory
+  * This will create a directory `<root>/build/libroadrunner-deps`. Change to this directory.
   * Run CMake with your desired generator and options. Select `<root>/source/libroadrunner-deps` as your source directory. Valid generates are Visual Studio 2015 64- or 32-bit, Xcode, and Unix Makefiles. Refer to the CMake manual on how to set options. The required options are as follows:
 ```
 CMAKE_BUILD_TYPE=Release
