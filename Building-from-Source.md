@@ -62,6 +62,9 @@ You will want to create a directory to house the entire roadrunner build, includ
 
 `<prefix>` is the path to the folder that you put all of this in. We will refer back to it when needed.
 
+You may want to create separate debug and release build and install folders if you are planning to use both 
+build types, for example "build_debug" and "build_release" instead of just "build"
+
 **Note: install libroadrunner-deps to '$PREFIX/install/roadrunner' not '$PREFIX/install/libroadrunner-deps'**
 
 ## Space requirements
