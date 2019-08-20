@@ -110,6 +110,7 @@ environment that you will be using. For example, if you use Visual Studio 2017, 
 CMAKE_BUILD_TYPE=Release
 CMAKE_INSTALL_PREFIX=<root>/install/roadrunner
 ```
+  * Set `LLVM_CONFIG` to the path to the llvm-config executable, which should be under `<prefix>/install/llvm/bin`
   * If you are on Windows, you **will need to pass in the path to your `mc.exe`** You can find it under `C:\Program Files(x86)\Windows Kits\` in one of the directories. Try searching, and you should find it.
 ```
 CMAKE_MC_COMPILER=C:/Program Files (x86)/Windows Kits/[SOME OS NUMBER]/bin/x64/mc.exe
