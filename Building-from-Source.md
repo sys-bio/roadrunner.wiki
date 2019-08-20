@@ -137,9 +137,6 @@ RR_USE_CXX11=OFF
 USE_TR1_CXX_NS=ON for Linux, OFF otherwise
 LIBSBML_LIBRARY=<absolute-path-to-libsbml>               # May need to be set manually
 LIBSBML_STATIC_LIBRARY=<absolute-path-to-static-libsbml> # May need to be set manually
-THIRD_PARTY_INSTALL=<prefix>/install/roadrunner`
-CMAKE_INSTALL_PREFIX=<prefix>/install/roadrunner
-LLVM_CONFIG_EXECUTABLE=<prefix>/install/llvm/bin/llvm-config (or wherever it is)
 ```
 
 ### Building Python
