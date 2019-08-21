@@ -146,13 +146,17 @@ not be by default even if `CMAKE_BUILD_TYPE` is set to Release**
 ### Building Python
 * To build the Python wrapper, add the following options. These paths will, in general, be different across systems. Therefore, please make note of how your specific Python installation is configured and substitute the appropriate paths for the interpreter, library, and include directory below. If you are using Python3, this information may be easily obtained from the [sysconfig](https://docs.python.org/3/library/sysconfig.html) module.
 * Note that each of the Python paths **must be linked to the same installation**, even if they are both 2.7 or 3.4, if you have multiple Python installations, please verify that these paths have the same prefix.
-* You will also have to install the SWIG executable and link to it in CMake
+* You will also have to install the SWIG executable and link to it in CMake. Specifically, set:
+```
+SWIG_DIR=<swig-main-folder>/Lib
+SWIG_EXECUTABLE=<swig-main-folder>/swig.exe
+```
 * Building the Python wrapper in Debug mode is difficult because it wants to look for Python debug libraries and you may not have those
 * Sometimes you may have some trouble with your specific installation of Python, but if you have Spyder for Tellurium installed you can always compile against Tellurium's Python installation and you probably won't get Tellurium specific errors
 ```
 BUILD_PYTHON=ON
-PYTHON_EXECUTABLE=/path/to/python-interp
-PYTHON_LIBRARY=/path/to/python-lib
+PYTHON_EXECUTABLE=/path/to/python-interp (python.exe)
+PYTHON_LIBRARY=/path/to/python-lib (the lib that includes the version number, i.e. python36.lib for Python 3.6)
 PYTHON_INCLUDE_DIR=/path/to/python/include/dir
 ```
 * Build and install the project. For Visual Studio, run the INSTALL target. For Xcode, select the install target and hit run. For a Makefile build, run `make install`.
