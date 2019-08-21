@@ -138,6 +138,10 @@ USE_TR1_CXX_NS=ON for Linux, OFF otherwise
 LIBSBML_LIBRARY=<absolute-path-to-libsbml>               # May need to be set manually
 LIBSBML_STATIC_LIBRARY=<absolute-path-to-static-libsbml> # May need to be set manually
 ```
+Generate, then open the solution and build INSTALL for a VS build. Run `make install` for a Makefile build.
+
+**Note: when generating for Visual Studio on release mode, set VS to Release mode if it is not already. It may
+not be by default even if `CMAKE_BUILD_TYPE` is set to Release**
 
 ### Building Python
 * To build the Python wrapper, add the following options. These paths will, in general, be different across systems. Therefore, please make note of how your specific Python installation is configured and substitute the appropriate paths for the interpreter, library, and include directory below. If you are using Python3, this information may be easily obtained from the [sysconfig](https://docs.python.org/3/library/sysconfig.html) module.
