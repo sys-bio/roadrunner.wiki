@@ -156,7 +156,8 @@ SWIG_EXECUTABLE=<swig-main-folder>/swig.exe
 ```
 BUILD_PYTHON=ON
 PYTHON_EXECUTABLE=/path/to/python-interp (python.exe)
-PYTHON_LIBRARY=/path/to/python-lib (the lib that includes the version number, i.e. python36.lib for Python 3.6)
+PYTHON_LIBRARY=/path/to/python-lib (the lib that includes the version number, i.e. python36.lib for Python 3.6.
+For linux, supply the path to the lib directory with the version number i.e. python3.6 for Python 3.6)
 PYTHON_INCLUDE_DIR=/path/to/python/include/dir
 ```
 * Build and install the project. For Visual Studio, run the INSTALL target. For Xcode, select the install target and hit run. For a Makefile build, run `make install`.
