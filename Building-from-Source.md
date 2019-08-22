@@ -134,7 +134,7 @@ CMAKE_INSTALL_PREFIX=<root>/install/roadrunner
 LLVM_CONFIG_EXECUTABLE=/path/to/llvm-3.5.2/bin/llvm-config
 THIRD_PARTY_INSTALL_FOLDER=<root>/install/roadrunner
 RR_USE_CXX11=OFF
-USE_TR1_CXX_NS=ON for Linux, OFF otherwise
+USE_TR1_CXX_NS=OFF
 LIBSBML_LIBRARY=<absolute-path-to-libsbml>               # May need to be set manually
 LIBSBML_STATIC_LIBRARY=<absolute-path-to-static-libsbml> # May need to be set manually
 ```
