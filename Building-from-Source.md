@@ -103,7 +103,7 @@ environment that you will be using. For example, if you use Visual Studio 2017, 
 ## Non-LLVM
   * All dependencies other than LLVM are hosted in their own repository: https://github.com/sys-bio/libroadrunner-deps
   * In the directory `<root>/source`, run `git clone https://github.com/sys-bio/libroadrunner-deps.git`
-  * This will create a directory `<root>/source/libroadrunner-deps`. Change to this directory.
+  * This will create a directory `<root>/source/libroadrunner-deps`.
   * Run CMake with your desired generator and options. Select `<root>/source/libroadrunner-deps` as your source directory and `<root>/build/libroadrunner-deps` as your build directory. Valid generates are Visual Studio 2015 64- or 32-bit, Xcode, and Unix Makefiles. Refer to the CMake manual on how to set options. The required options are as follows:
 ```
 CMAKE_BUILD_TYPE=Release
@@ -126,8 +126,8 @@ CMAKE_MC_COMPILER=C:/Program Files (x86)/Windows Kits/[SOME OS NUMBER]/bin/x64/m
 not be by default even if `CMAKE_BUILD_TYPE` is set to Release**
 
 # Building Roadrunner
-* Navigate to `<root>/source` and run `git clone git@github.com:sys-bio/roadrunner.git`
-* This will create a directory `<root>/build/roadrunner`. Run CMake with your desired generator (Makefiles, XCode, or Visual Studio). The generator should be the same as the one used for the dependencies. Select `<root>/source/roadrunner` as your source directory. Select `<root>/build/roadrunner as your build directory. Set the following options:
+* Navigate to `<root>/source` and run `git clone https://github.com/sys-bio/roadrunner.git`
+* This will create a directory `<root>/source/roadrunner`. Run CMake with your desired generator (Makefiles, XCode, or Visual Studio). The generator should be the same as the one used for the dependencies. Select `<root>/source/roadrunner` as your source directory. Select `<root>/build/roadrunner as your build directory. Set the following options:
 ```
 CMAKE_BUILD_TYPE=Release (or Debug for a debug build)
 CMAKE_INSTALL_PREFIX=<root>/install/roadrunner
