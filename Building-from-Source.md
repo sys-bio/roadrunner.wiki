@@ -46,7 +46,7 @@ cmake --build . --config Release
 You will want to create a directory to house the entire roadrunner build, including not just this repo but also the libroadrunner-deps repo and LLVM. You should start by creating this file structure somewhere not admin-locked
 
 ```
-<prefix>
+<root>
 ├── build
 │   ├── llvm
 │   ├── libroadrunner-deps
@@ -60,7 +60,7 @@ You will want to create a directory to house the entire roadrunner build, includ
     └── roadrunner
 ```
 
-`<prefix>` is the path to the folder that you put all of this in. We will refer back to it when needed.
+`<root>` is the path to the folder that you put all of this in. We will refer back to it when needed.
 
 You may want to create separate debug and release build and install folders if you are planning to use both 
 build types, for example "build_debug" and "build_release" instead of just "build"
@@ -94,17 +94,16 @@ environment that you will be using. For example, if you use Visual Studio 2017, 
     * Fun note: If you do need to install a newer version of CMake, it won't uninstall the older version, so make sure you're not just using the old version again.
   * Make sure that you are using the same generators and compilers for all of the build process
   * (We recommend using CMake to do an out-of-source build of LLVM. Install it to a non-system-wide directory. The Roadrunner team never uses Autotools to compile LLVM.)
-  * In CMake, change the `CMAKE_INSTALL_PREFIX` to `<prefix>/install/llvm`
+  * In CMake, change the `CMAKE_INSTALL_PREFIX` to `<root>/install/llvm`
   * After you have generated the build files for LLVM, build the `INSTALL` project.
-  * Once it is finished compiling, check `<prefix>/install/llvm/bin` and verify that `llvm-config` is there
+  * Once it is finished compiling, check `<root>/install/llvm/bin` and verify that `llvm-config` is there
 ### Checklist
 - [ ] `CMAKE_INSTALL_PREFIX` set to `<prefix>/install/llvm`
 - [ ] `LLVM_TARGETS_TO_BUILD` set to `X86`
 ## Non-LLVM
   * All dependencies other than LLVM are hosted in their own repository: https://github.com/sys-bio/libroadrunner-deps
-  * Create a directory for storing Roadrunner files. This directory will be referred to as `<root>` hereafter.
-  * Create a directory `<root>/source` and run `git clone git@github.com:sys-bio/libroadrunner-deps.git` within this directory
-  * This will create a directory `<root>/build/libroadrunner-deps`. Change to this directory.
+  * In the directory `<root>/source`, run `git clone https://github.com/sys-bio/libroadrunner-deps.git`
+  * This will create a directory `<root>/source/libroadrunner-deps`. Change to this directory.
   * Run CMake with your desired generator and options. Select `<root>/source/libroadrunner-deps` as your source directory. Valid generates are Visual Studio 2015 64- or 32-bit, Xcode, and Unix Makefiles. Refer to the CMake manual on how to set options. The required options are as follows:
 ```
 CMAKE_BUILD_TYPE=Release
@@ -120,7 +119,8 @@ CMAKE_MC_COMPILER=C:/Program Files (x86)/Windows Kits/[SOME OS NUMBER]/bin/x64/m
 ### Checklist
 - [ ] `LLVM_CONFIG` set to the appropriate path (see above)
 - [ ] `CMAKE_INSTALL_PREFIX` set to `<prefix>/install/roadrunner`
-- [ ] `CMAKE_BUILD_TYPE` set to Release
+- [ ] `CMAKE_BUILD_TYPE` set to Release\
+- [ ] `CMAKE_MC_COMPILER` properly set if on Windows
 
 **Note: when generating for Visual Studio on release mode, set VS to Release mode if it is not already. It may
 not be by default even if `CMAKE_BUILD_TYPE` is set to Release**
