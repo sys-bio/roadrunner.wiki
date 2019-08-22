@@ -119,7 +119,7 @@ CMAKE_MC_COMPILER=C:/Program Files (x86)/Windows Kits/[SOME OS NUMBER]/bin/x64/m
 ### Checklist
 - [ ] `LLVM_CONFIG` set to the appropriate path (see above)
 - [ ] `CMAKE_INSTALL_PREFIX` set to `<prefix>/install/roadrunner`
-- [ ] `CMAKE_BUILD_TYPE` set to Release\
+- [ ] `CMAKE_BUILD_TYPE` set to Release
 - [ ] `CMAKE_MC_COMPILER` properly set if on Windows
 
 **Note: when generating for Visual Studio on release mode, set VS to Release mode if it is not already. It may
