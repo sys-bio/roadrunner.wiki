@@ -55,9 +55,6 @@ You will want to create a directory to house the entire roadrunner build, includ
 │   ├── llvm
 │   └── roadrunner
 └── source
-    ├── llvm
-    ├── libroadrunner-deps
-    └── roadrunner
 ```
 
 `<root>` is the path to the folder that you put all of this in. We will refer back to it when needed.
