@@ -81,7 +81,7 @@ If you don't know how to clone a repository from Github, now is a perfect time t
 * Roadrunner has two sets of dependencies: LLVM and non-LLVM. LLVM can be built via a single CMake script. We also provide a single CMake script for building the rest of the dependencies.
 
 ## LLVM
-Note, this wiki is in the process of being updated, but LLVM 6.0 support is coming. Word of advice, if you need to build LLVM, start with release because it's much faster
+LLVM 6.0 support is relatively new but seems to work. Word of advice, if you need to build LLVM, start with release because it's much faster.
 
 Here are pre-built windows LLVM-6 libraries: [llvm-release.tar.gz (233MB)](http://students.washington.edu/andrewhu/llvm-release.tar.gz) [llvm-release.7z (130 MB)](http://students.washington.edu/andrewhu/llvm-release.7z) [llvm-debug.tar.gz (288MB)](http://students.washington.edu/andrewhu/llvm-debug.tar.gz) [llvm-debug.7z (439MB)](http://students.washington.edu/andrewhu/llvm-debug.7z) 
 
@@ -97,6 +97,14 @@ environment that you will be using. For example, if you use Visual Studio 2017, 
 ### Checklist
 - [ ] `CMAKE_INSTALL_PREFIX` set to `<prefix>/install/llvm`
 - [ ] `LLVM_TARGETS_TO_BUILD` set to `X86`
+### Detailed instructions, particularly for Mac and maybe elsewhere
+  * Download LLVM 6.0.1 source code from [https://releases.llvm.org/download.html](https://releases.llvm.org/download.html)
+  * Unpack it with `gunzip llvm-6.0.1.src.tar.xz.tz`
+  * Unpack again and move to source directory: `tar -C <root>/source/ -xvf llvm-6.0.1.src.tar`
+  * Change directory to <root>/build/llvm.
+  * Configure with `cmake ../../source/llvm-6.0.1.src/ -DCMAKE_INSTALL_PREFIX=../../install/llvm`.
+  * Compile with `make`.
+  * Install with `make install`. This installs LLVM to <root>/install/llvm.
 ## Non-LLVM
   * All dependencies other than LLVM are hosted in their own repository: https://github.com/sys-bio/libroadrunner-deps
   * In the directory `<root>/source`, run `git clone https://github.com/sys-bio/libroadrunner-deps.git`
