@@ -97,7 +97,7 @@ environment that you will be using. For example, if you use Visual Studio 2017, 
 ### Checklist
 - [ ] `CMAKE_INSTALL_PREFIX` set to `<prefix>/install/llvm`
 - [ ] `LLVM_TARGETS_TO_BUILD` set to `X86`
-### Detailed instructions, particularly for Mac and maybe elsewhere
+### Detailed instructions, particularly for Mac
   * Download LLVM 6.0.1 source code from [https://releases.llvm.org/download.html](https://releases.llvm.org/download.html)
   * Unpack it with `gunzip llvm-6.0.1.src.tar.xz.tz`
   * Unpack again and move to source directory: `tar -C <root>/source/ -xvf llvm-6.0.1.src.tar`
@@ -130,6 +130,15 @@ CMAKE_MC_COMPILER=C:/Program Files (x86)/Windows Kits/[SOME OS NUMBER]/bin/x64/m
 **Note: when generating for Visual Studio on release mode, set VS to Release mode if it is not already. It may
 not be by default even if `CMAKE_BUILD_TYPE` is set to Release**
 
+### Detailed instructions, particularly for Mac
+  * Change directory to <root>/source/.
+  * Clone libroadrunner-deps: `git clone https://github.com/andrewbriand/libroadrunner-deps.git`. In principle, the version at `https://github.com/sys-bio/libroadrunner-deps.git` should be better, but it didn't work for me.
+  * Change directory to <root>/build/libroadrunner-deps.
+  * Configure with: `cmake ../../source/libroadrunner-deps/ -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=../../install/roadrunner`.
+  * Make with `make`.
+  * This might fail if libxml2 or other dependencies are missing. If so, install them and try again.
+  * Install with `make install`. This installs to <root>/install/roadrunner.
+
 # Building Roadrunner
 * Navigate to `<root>/source` and run `git clone https://github.com/sys-bio/roadrunner.git`
 * This will create a directory `<root>/source/roadrunner`. Run CMake with your desired generator (Makefiles, XCode, or Visual Studio). The generator should be the same as the one used for the dependencies. Select `<root>/source/roadrunner` as your source directory. Select `<root>/build/roadrunner as your build directory. Set the following options:
@@ -147,6 +156,14 @@ Generate, then open the solution and build INSTALL for a VS build. Run `make ins
 
 **Note: when generating for Visual Studio on release mode, set VS to Release mode if it is not already. It may
 not be by default even if `CMAKE_BUILD_TYPE` is set to Release**
+
+### Detailed instructions, particularly for Mac
+  * Change directory to <root>/source/.
+  * Clone roadrunner with `git clone https://github.com/sys-bio/roadrunner.git`.
+  * Configure with `cmake ../../source/roadrunner/ -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=../../install/roadrunner/ -DLLVM_CONFIG_EXECUTABLE=../../install/llvm/bin/llvm-config -DTHIRD_PARTY_INSTALL_FOLDER=../../install/roadrunner/ -DRR_USE_CXX11=OFF -DUSE_TR1_CXX_NS=OFF -DCMAKE_CXX_FLAGS="-lcurses"`. The -lcurses option shouldn't be needed but was for me.
+  * Compile with `make`.
+  * Install with `make install`.
+
 
 ### Building Python
 * To build the Python wrapper, add the following options. These paths will, in general, be different across systems. Therefore, please make note of how your specific Python installation is configured and substitute the appropriate paths for the interpreter, library, and include directory below. If you are using Python3, this information may be easily obtained from the [sysconfig](https://docs.python.org/3/library/sysconfig.html) module.
