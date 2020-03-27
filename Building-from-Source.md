@@ -101,7 +101,7 @@ environment that you will be using. For example, if you use Visual Studio 2017, 
   * Download LLVM 6.0.1 source code from [https://releases.llvm.org/download.html](https://releases.llvm.org/download.html)
   * Unpack it with `gunzip llvm-6.0.1.src.tar.xz.tz`
   * Unpack again and move to source directory: `tar -C <root>/source/ -xvf llvm-6.0.1.src.tar`
-  * Change directory to <root>/build/llvm.
+  * Change directory to `<root>/build/llvm`.
   * Configure with `cmake ../../source/llvm-6.0.1.src/ -DCMAKE_INSTALL_PREFIX=../../install/llvm`.
   * Compile with `make`.
   * Install with `make install`. This installs LLVM to <root>/install/llvm.
@@ -131,13 +131,13 @@ CMAKE_MC_COMPILER=C:/Program Files (x86)/Windows Kits/[SOME OS NUMBER]/bin/x64/m
 not be by default even if `CMAKE_BUILD_TYPE` is set to Release**
 
 ### Detailed instructions, particularly for Mac
-  * Change directory to <root>/source/.
+  * Change directory to `<root>/source/`.
   * Clone libroadrunner-deps: `git clone https://github.com/andrewbriand/libroadrunner-deps.git`. In principle, the version at `https://github.com/sys-bio/libroadrunner-deps.git` should be better, but it didn't work for me.
-  * Change directory to <root>/build/libroadrunner-deps.
+  * Change directory to `<root>/build/libroadrunner-deps`.
   * Configure with: `cmake ../../source/libroadrunner-deps/ -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=../../install/roadrunner`.
   * Make with `make`.
   * This might fail if libxml2 or other dependencies are missing. If so, install them and try again.
-  * Install with `make install`. This installs to <root>/install/roadrunner.
+  * Install with `make install`. This installs to `<root>/install/roadrunner`.
 
 # Building Roadrunner
 * Navigate to `<root>/source` and run `git clone https://github.com/sys-bio/roadrunner.git`
@@ -158,7 +158,7 @@ Generate, then open the solution and build INSTALL for a VS build. Run `make ins
 not be by default even if `CMAKE_BUILD_TYPE` is set to Release**
 
 ### Detailed instructions, particularly for Mac
-  * Change directory to <root>/source/.
+  * Change directory to `<root>/source/`.
   * Clone roadrunner with `git clone https://github.com/sys-bio/roadrunner.git`.
   * Configure with `cmake ../../source/roadrunner/ -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=../../install/roadrunner/ -DLLVM_CONFIG_EXECUTABLE=../../install/llvm/bin/llvm-config -DTHIRD_PARTY_INSTALL_FOLDER=../../install/roadrunner/ -DRR_USE_CXX11=OFF -DUSE_TR1_CXX_NS=OFF -DCMAKE_CXX_FLAGS="-lcurses"`. The -lcurses option shouldn't be needed but was for me.
   * Compile with `make`.
