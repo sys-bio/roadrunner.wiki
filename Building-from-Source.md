@@ -99,8 +99,7 @@ environment that you will be using. For example, if you use Visual Studio 2017, 
 - [ ] `LLVM_TARGETS_TO_BUILD` set to `X86`
 ### Detailed instructions, particularly for Mac
   * Download LLVM 6.0.1 source code from [https://releases.llvm.org/download.html](https://releases.llvm.org/download.html)
-  * Unpack it with `gunzip llvm-6.0.1.src.tar.xz.tz`
-  * Unpack again and move to source directory: `tar -C <root>/source/ -xvf llvm-6.0.1.src.tar`
+  * Unpack and move to source directory: `tar -C <root>/source/ -xvf llvm-6.0.1.src.tar`
   * Change directory to `<root>/build/llvm`.
   * Configure with `cmake ../../source/llvm-6.0.1.src/ -DCMAKE_INSTALL_PREFIX=../../install/llvm`.
   * Compile with `make`.
