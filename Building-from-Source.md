@@ -85,7 +85,6 @@ LLVM 6.0 support is relatively new but seems to work. Word of advice, if you nee
 
 Here are pre-built windows LLVM-6 libraries: [llvm-release.tar.gz (233MB)](http://students.washington.edu/andrewhu/llvm-release.tar.gz) [llvm-release.7z (130 MB)](http://students.washington.edu/andrewhu/llvm-release.7z) [llvm-debug.tar.gz (288MB)](http://students.washington.edu/andrewhu/llvm-debug.tar.gz) [llvm-debug.7z (439MB)](http://students.washington.edu/andrewhu/llvm-debug.7z) 
 
-  * Right now, only **an edited version of LLVM 3.5.2** is supported. There are just a few small fixes to the LLVM source to get it to compile on Visual Studio greater than 2013. You can either [download it here](http://students.washington.edu/andrewhu/llvm-edit-3.5.2.zip) or you can read about the three lines of changes in [this issue (460)](https://github.com/sys-bio/roadrunner/issues/460)
   * First, make sure that you have an up-to date version of CMake that has generators that correspond to the development 
 environment that you will be using. For example, if you use Visual Studio 2017, you will need CMake at least above 3.0
     * Fun note: If you do need to install a newer version of CMake, it won't uninstall the older version, so make sure you're not just using the old version again.
@@ -144,7 +143,7 @@ not be by default even if `CMAKE_BUILD_TYPE` is set to Release**
 ```
 CMAKE_BUILD_TYPE=Release (or Debug for a debug build)
 CMAKE_INSTALL_PREFIX=<root>/install/roadrunner
-LLVM_CONFIG_EXECUTABLE=/path/to/llvm-3.5.2/bin/llvm-config
+LLVM_CONFIG_EXECUTABLE=/path/to/llvm-6.0.1/bin/llvm-config
 THIRD_PARTY_INSTALL_FOLDER=<root>/install/roadrunner
 RR_USE_CXX11=OFF
 USE_TR1_CXX_NS=OFF
