@@ -130,7 +130,7 @@ not be by default even if `CMAKE_BUILD_TYPE` is set to Release**
 
 ### Detailed instructions, particularly for Mac
   * Change directory to `<root>/source/`.
-  * Clone libroadrunner-deps: `git clone https://github.com/andrewbriand/libroadrunner-deps.git`. In principle, the version at `https://github.com/sys-bio/libroadrunner-deps.git` should be better, but it didn't work for me.
+  * Clone libroadrunner-deps: `git clone https://github.com/sys-bio/libroadrunner-deps.git`.
   * Change directory to `<root>/build/libroadrunner-deps`.
   * Configure with: `cmake ../../source/libroadrunner-deps/ -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=../../install/roadrunner`.
   * Make with `make`.
