@@ -171,7 +171,7 @@ not be by default even if `CMAKE_BUILD_TYPE` is set to Release**
 SWIG_DIR=<swig-main-folder>/Lib
 SWIG_EXECUTABLE=<swig-main-folder>/swig.exe
 ```
-* Building the Python wrapper in Debug mode is difficult because it wants to look for Python debug libraries and you may not have those
+* Building the Python wrapper in Debug mode is difficult because it wants to look for Python debug libraries and you may not have those ([see below](#building-python-in-debug-mode))
 * Sometimes you may have some trouble with your specific installation of Python, but if you have Spyder for Tellurium installed you can always compile against Tellurium's Python installation and you probably won't get Tellurium specific errors
 ```
 BUILD_PYTHON=ON
@@ -182,3 +182,21 @@ PYTHON_INCLUDE_DIR=/path/to/python/include/dir
 ```
 * Build and install the project. For Visual Studio, run the INSTALL target. For Xcode, select the install target and hit run. For a Makefile build, run `make install`.
 * You can verify that your `roadrunner.py` and `_roadrunner.pyd` were correctly compiled, using a pre-built Spyder for Tellurium distribution. If you look in the Tellurium install directory under, `python-2.7.13.amd64/Lib/site-packages/roadrunner`, you should find those two files. Save a copy of them, and copy your compiled versions into that directory. If you start Tellurium, and can run a model fine, then you have correctly built the Python wrapper.
+
+### Building Python in Debug Mode
+There are currently some issues with building the Python wrappers in debug mode. Namely, the linker tries to look for Python debug library "python36_d.lib" and creates all sorts of problems during linking and runtime.
+
+However, at least for Windows, there seems to be a way to circumvent this issue by building roadrunner under "RelWithDebInfo" configuration. This prevents the linker from looking for Python debug libraries while still allowing for debugging. Here are the steps:
+
+* Build LLVM and libroadrunner-deps in Release mode
+* In the cmake step for roadrunner, set CMAKE_BUILD_TYPE to Release (and enable build Python, etc. as in the previous section)
+* Open "rr.sln". In Visual Studio, select RelWithDebInfo configuration on the top bar.
+* Now build the INSTALL target.
+* Run `python setup.py bdist_wheel` in `install/roadrunner` and install the wheel using `pip`.
+
+After this, if one wishes to stop at breakpoints in the C++ code while running a Python program:
+
+* In VS, create an empty project in "rr.sln" called "python-debug". In Configuration Properties -> Debugging, set "Command" to the path to `python.exe` (it should be the same interpreter used in building).
+* Set "Command Arguments" to the path of the Python script to be debugged.
+* Set "Working Directory" optionally for I/O.
+* Finally, in Solution Explorer, set "python-debug" as startup project. Now when the script is run from the top bar, the debugger will stop at breakpoints set in the C++ source.
