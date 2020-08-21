@@ -81,7 +81,17 @@ If you don't know how to clone a repository from Github, now is a perfect time t
 * Roadrunner has two sets of dependencies: LLVM and non-LLVM. LLVM can be built via a single CMake script. We also provide a single CMake script for building the rest of the dependencies.
 
 ## LLVM
-LLVM 6.0 support is relatively new but seems to work. Word of advice, if you need to build LLVM, start with release because it's much faster.
+LLVM 6.0 support was added in late 2019.  We have created our own fork of the project, since a few things needed to be tweaked to better support roadrunner's use of it.  The local fork is at https://github.com/sys-bio/llvm-6.0.1 and was created via the following method (in case anyone needs to reproduce this in the future, if we upgrade to a later version of llvm).  After creating a 'llvm-6.0.1' project on github:
+
+```
+git clone --bare --single-branch --branch release/6.x https://github.com/llvm/llvm-project.git
+cd llvm-project.git/
+git push --mirror https://github.com/sys-bio/llvm-6.0.1.git
+```
+
+Now that that was done, all you need to do is:
+
+```git clone https://github.com/sys-bio/llvm-6.0.1.git```
 
 Here are pre-built windows LLVM-6 libraries: [llvm-release.tar.gz (233MB)](http://students.washington.edu/andrewhu/llvm-release.tar.gz) [llvm-release.7z (130 MB)](http://students.washington.edu/andrewhu/llvm-release.7z) [llvm-debug.tar.gz (288MB)](http://students.washington.edu/andrewhu/llvm-debug.tar.gz) [llvm-debug.7z (439MB)](http://students.washington.edu/andrewhu/llvm-debug.7z) 
 
