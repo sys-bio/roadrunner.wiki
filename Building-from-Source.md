@@ -106,16 +106,17 @@ environment that you will be using. For example, if you use Visual Studio 2017, 
 ### Checklist
 - [ ] `CMAKE_INSTALL_PREFIX` set to `<prefix>/install/llvm`
 - [ ] `LLVM_TARGETS_TO_BUILD` set to `X86`
-#### (When compiling for Visual Studio 2019; perhaps other platforms as well?)
+
+#### The following options are turned on by default in the forked version of the source, but not in the original:
 - [ ] `LLVM_ENABLE_EH` turned on.
 - [ ] `LLVM_OPTIMIZED_TABLEGEN` turned on.
 - [ ] `LLVM_ENABLE_RTTI` turned on.
 
 ### Detailed instructions, particularly for Mac
-  * Download LLVM 6.0.1 source code from [https://releases.llvm.org/download.html](https://releases.llvm.org/download.html)
-  * Unpack and move to source directory: `tar -C <root>/source/ -xvf llvm-6.0.1.src.tar`
+  * In the directory `<root>/source`, run `git clone https://github.com/sys-bio/llvm-6.0.1.git`
+  * This will create a directory `<root>/source/llvm-6.0.1/llvm/`.
   * Change directory to `<root>/build/llvm`.
-  * Configure with `cmake ../../source/llvm-6.0.1.src/ -DCMAKE_INSTALL_PREFIX=../../install/llvm`.
+  * Configure with `cmake ../../source/llvm-6.0.1/llvm/ -DCMAKE_INSTALL_PREFIX=../../install/llvm -DLLVM_TARGETS_TO_BUILD=X86`.
   * Compile with `make`.
   * Install with `make install`. This installs LLVM to <root>/install/llvm.
 ## Non-LLVM
