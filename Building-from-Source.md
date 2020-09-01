@@ -81,17 +81,17 @@ If you don't know how to clone a repository from Github, now is a perfect time t
 * Roadrunner has two sets of dependencies: LLVM and non-LLVM. LLVM can be built via a single CMake script. We also provide a single CMake script for building the rest of the dependencies.
 
 ## LLVM
-LLVM 6.0 support was added in late 2019.  We have created our own fork of the project, since a few things needed to be tweaked to better support roadrunner's use of it.  The local fork is at https://github.com/sys-bio/llvm-6.0.1 and was created via the following method (in case anyone needs to reproduce this in the future, if we upgrade to a later version of llvm).  After creating a 'llvm-6.0.1' project on github:
+LLVM 6.0 support was added in late 2019.  We have created our own fork of the project, since a few things needed to be tweaked to better support roadrunner's use of it.  The local fork is at https://github.com/sys-bio/llvm-6.x and was created via the following method (in case anyone needs to reproduce this in the future, if we upgrade to a later version of llvm).  After creating a 'llvm-6.x' project on github:
 
 ```
 git clone --bare --single-branch --branch release/6.x https://github.com/llvm/llvm-project.git
 cd llvm-project.git/
-git push --mirror https://github.com/sys-bio/llvm-6.0.1.git
+git push --mirror https://github.com/sys-bio/llvm-6.x.git
 ```
 
 Now that that was done, all you need to do is:
 
-```git clone https://github.com/sys-bio/llvm-6.0.1.git```
+```git clone https://github.com/sys-bio/llvm-6.x.git```
 
 Here are pre-built windows LLVM-6 libraries: [llvm-release.tar.gz (233MB)](http://students.washington.edu/andrewhu/llvm-release.tar.gz) [llvm-release.7z (130 MB)](http://students.washington.edu/andrewhu/llvm-release.7z) [llvm-debug.tar.gz (288MB)](http://students.washington.edu/andrewhu/llvm-debug.tar.gz) [llvm-debug.7z (439MB)](http://students.washington.edu/andrewhu/llvm-debug.7z) 
 
@@ -113,10 +113,10 @@ environment that you will be using. For example, if you use Visual Studio 2017, 
 - [ ] `LLVM_ENABLE_RTTI` turned on.
 
 ### Detailed instructions, particularly for Mac
-  * In the directory `<root>/source`, run `git clone https://github.com/sys-bio/llvm-6.0.1.git`
-  * This will create a directory `<root>/source/llvm-6.0.1/llvm/`.
+  * In the directory `<root>/source`, run `git clone https://github.com/sys-bio/llvm-6.x.git`
+  * This will create a directory `<root>/source/llvm-6.x/llvm/`.
   * Change directory to `<root>/build/llvm`.
-  * Configure with `cmake ../../source/llvm-6.0.1/llvm/ -DCMAKE_INSTALL_PREFIX=../../install/llvm -DLLVM_TARGETS_TO_BUILD=X86`.
+  * Configure with `cmake ../../source/llvm-6.x/llvm/ -DCMAKE_INSTALL_PREFIX=../../install/llvm -DLLVM_TARGETS_TO_BUILD=X86`.
   * Compile with `make`.
   * Install with `make install`. This installs LLVM to <root>/install/llvm.
 ## Non-LLVM
@@ -159,7 +159,7 @@ not be by default even if `CMAKE_BUILD_TYPE` is set to Release**
 ```
 CMAKE_BUILD_TYPE=Release (or Debug for a debug build)
 CMAKE_INSTALL_PREFIX=<root>/install/roadrunner
-LLVM_CONFIG_EXECUTABLE=/path/to/llvm-6.0.1/bin/llvm-config
+LLVM_CONFIG_EXECUTABLE=/path/to/llvm-6.x/bin/llvm-config
 THIRD_PARTY_INSTALL_FOLDER=<root>/install/roadrunner
 RR_USE_CXX11=OFF
 USE_TR1_CXX_NS=OFF
