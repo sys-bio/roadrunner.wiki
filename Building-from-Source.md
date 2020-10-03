@@ -75,7 +75,7 @@ Building the entire project: LLVM, roadrunner, and its dependencies for Debug an
 If you want to have separate build and install directories for debug vs release versions, that can easily go over 40-45 GB. In order to mitigate this, you can build & install the debug/release versions of libroadrunner-deps, since it changes so infrequently, then delete the build files.
 
 ## Cloning the repositories
-There are three repositories: roadrunner, libroadrunner-deps, and llvm. Each of these should live in their respective folders under `<prefix>/source`. For now there will be nothing under `build` or `install`. Later we will put the CMake generated build files in `build`, and after compiling some components will be installed to `install`.
+There are three repositories: roadrunner, libroadrunner-deps, and llvm. Each of these should live in their respective folders under `<prefix>/source`. For now, there will be nothing under `build` or `install`. Later we will put the CMake generated build files in `build`, and after compiling some components will be installed to `install`.
 
 If you don't know how to clone a repository from Github, now is a perfect time to learn. [Here](http://students.washington.edu/uwigem/18sp/documents/Drylab%20Unix-Shell-SSH-Git.pdf) is a good introduction to command line and Git
 
@@ -97,9 +97,9 @@ Now that that was done, all you need to do is:
 
 **Into what directory do we clone this into**
 
-** If I clone into build I get llvm-6.x with another llvm directory inside that, then rest of the llvm code inside that direcyory. what happens to the llvm directory I created in the section above, called RR directories?**
+**If I clone into build I get llvm-6.x with another llvm directory inside that, then rest of the llvm code inside that direcyory. what happens to the llvm directory I created in the section above, called RR directories?**
 
-** I don't know what to do with the prebuilt binaries**
+**I don't know what to do with the prebuilt binaries**
 
 Here are pre-built windows LLVM-6 libraries: [llvm-release.tar.gz (233MB)](http://students.washington.edu/andrewhu/llvm-release.tar.gz) [llvm-release.7z (130 MB)](http://students.washington.edu/andrewhu/llvm-release.7z) [llvm-debug.tar.gz (288MB)](http://students.washington.edu/andrewhu/llvm-debug.tar.gz) [llvm-debug.7z (439MB)](http://students.washington.edu/andrewhu/llvm-debug.7z) 
 
