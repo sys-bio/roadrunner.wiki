@@ -97,6 +97,10 @@ Now that that was done, all you need to do is:
 
 **Into what directory do we clone this into**
 
+** If I clone into build I get llvm-6.x with another llvm directory inside that, then rest of the llvm code inside that direcyory. what happens to the llvm directory I created in the section above, called RR directories?**
+
+** I don't know what to do with the prebuilt binaries**
+
 Here are pre-built windows LLVM-6 libraries: [llvm-release.tar.gz (233MB)](http://students.washington.edu/andrewhu/llvm-release.tar.gz) [llvm-release.7z (130 MB)](http://students.washington.edu/andrewhu/llvm-release.7z) [llvm-debug.tar.gz (288MB)](http://students.washington.edu/andrewhu/llvm-debug.tar.gz) [llvm-debug.7z (439MB)](http://students.washington.edu/andrewhu/llvm-debug.7z) 
 
   * First, make sure that you have an up-to date version of CMake that has generators that correspond to the development 
