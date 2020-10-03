@@ -97,7 +97,7 @@ Now that that was done, all you need to do is:
 
 **Into what directory do we clone this into**
 
-**If I clone into build I get llvm-6.x with another llvm directory inside that, then rest of the llvm code inside that direcyory. what happens to the llvm directory I created in the section above, called RR directories?**
+**If I clone into build I get llvm-6.x with another llvm directory inside that, then the rest of the llvm code inside that directory. what happens to the llvm directory I created in the section above, called RR directories? Is that reserved for later on?**
 
 **I don't know what to do with the prebuilt binaries**
 
