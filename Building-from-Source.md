@@ -120,6 +120,8 @@ environment that you will be using. For example, if you use Visual Studio 2017, 
 - [ ] `LLVM_OPTIMIZED_TABLEGEN` turned on.
 - [ ] `LLVM_ENABLE_RTTI` turned on.
 
+**Do the following instructions apply to Windows as well?**
+
 ### Detailed instructions, particularly for Mac
   * In the directory `<root>/source`, run `git clone https://github.com/sys-bio/llvm-6.x.git`
   * This will create a directory `<root>/source/llvm-6.x/llvm/`.
