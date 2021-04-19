@@ -101,6 +101,8 @@ Now that that was done, all you need to do is:
 
 **I don't know what to do with the prebuilt binaries**
 
+**Don't worry, the links are actually dead! So move on and hope for the best**
+
 Here are pre-built windows LLVM-6 libraries: [llvm-release.tar.gz (233MB)](http://students.washington.edu/andrewhu/llvm-release.tar.gz) [llvm-release.7z (130 MB)](http://students.washington.edu/andrewhu/llvm-release.7z) [llvm-debug.tar.gz (288MB)](http://students.washington.edu/andrewhu/llvm-debug.tar.gz) [llvm-debug.7z (439MB)](http://students.washington.edu/andrewhu/llvm-debug.7z) 
 
   * First, make sure that you have an up-to date version of CMake that has generators that correspond to the development 
