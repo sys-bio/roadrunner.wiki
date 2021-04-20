@@ -4,6 +4,8 @@ For the latest build instructions we refer you to:
 
 [Build Instructions for roadRunner](http://sys-bio.github.io/roadrunner/docs-build/Installation/installation.html)
 
+---
+
 This guide assumes basic familiarity with git and command line. Please consult other tutorials if you need more information on these tools.
 
 # Other ways to obtain the software
