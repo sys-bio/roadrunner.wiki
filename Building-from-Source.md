@@ -1,4 +1,4 @@
-#This documentation is now decrecated
+# This documentation is now decrecated
 
 For the latest build instructions we refer you to:
 
